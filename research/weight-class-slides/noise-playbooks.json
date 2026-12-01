@@ -1,271 +1,1160 @@
-[
- {
-  "key": "01-swaps",
+{
+ "01-swaps": {
   "name": "Weight Class · Swaps",
-  "format": "slideshow",
-  "mirrors": "@eathealthylookgood swap grid (6.2M plays)",
-  "slide_count": 7,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors @eathealthylookgood swap grid (6.2M plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "Top: burger photo · Bottom: burger bowl photo · one-word white label on each half",
-   "Top: fries photo · Bottom: sweet potato fries photo · one-word white label on each half",
-   "Top: milkshake photo · Bottom: banana smoothie photo · one-word white label on each half",
-   "Top: bubble tea photo · Bottom: tea photo · one-word white label on each half",
-   "Top: cookies photo · Bottom: oat cookies photo · one-word white label on each half",
-   "Top: gummies photo · Bottom: frozen berries photo · one-word white label on each half",
-   "Weight Class on your phone (real screen) over a food photo · \"snap it. log it. done.\" · \"Weight Class · free on the App Store\""
+  "hashtags": [
+   "useweightclass",
+   "healthyswaps",
+   "foodswaps",
+   "caloriedeficit",
+   "calorietracking",
+   "healthyeating"
   ],
-  "caption": "easy swaps 🍔➡️🥗 which one are you trying? #healthyswaps #caloriedeficit #weightloss #fyp",
-  "example_slides": "research/weight-class-slides/out/01-swaps/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "easy swaps 🍔➡️🥗 which one are you trying first?",
+   "swaps that made my deficit so much easier, save this for later",
+   "small swaps > strict diets. which one surprised you?"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook: swap 1",
+    "instructions": "Add images that are related to this slide, like a burger on top and a burger bowl underneath! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "easy swaps that don't feel like dieting 🍔➡️🥗",
+     "swaps i wish i knew before my deficit...",
+     "healthy swaps that actually stuck for me",
+     "starting with burger ➡️ burger bowl"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Swap 2",
+    "instructions": "Add images that are related to this slide, like fries on top and sweet potato fries underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "fries ➡️ sweet potato fries",
+     "2. fries → sweet potato fries",
+     "swap fries for sweet potato fries"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Swap 3",
+    "instructions": "Add images that are related to this slide, like milkshake on top and banana smoothie underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "milkshake ➡️ banana smoothie",
+     "3. milkshake → banana smoothie",
+     "swap milkshake for banana smoothie"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "Swap 4",
+    "instructions": "Add images that are related to this slide, like bubble tea on top and tea underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "bubble tea ➡️ tea",
+     "4. bubble tea → tea",
+     "swap bubble tea for tea"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "Swap 5",
+    "instructions": "Add images that are related to this slide, like cookies on top and oat cookies underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "cookies ➡️ oat cookies",
+     "5. cookies → oat cookies",
+     "swap cookies for oat cookies"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "Swap 6",
+    "instructions": "Add images that are related to this slide, like gummies on top and frozen berries underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "gummies ➡️ frozen berries",
+     "6. gummies → frozen berries",
+     "swap gummies for frozen berries"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "and i log every swap in weight class, just snap a pic 📸",
+     "the app i track it all in is called weight class",
+     "weight class does the counting for me, i just take a pic"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "02-underlog",
+ "02-underlog": {
   "name": "Weight Class · Underlog",
-  "format": "slideshow",
-  "mirrors": "\"bloat vs debloat\" two-list cheat sheet (1.2M plays)",
-  "slide_count": 3,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors \"bloat vs debloat\" two-list cheat sheet (1.2M plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "Full photo with big text:  · box: \"foods people under-log\nvs\nfoods that are hard to get wrong\"",
-   "White page, title \"EASY TO UNDER-LOG\" (weigh these), 3×3 photo tiles: olive oil (1 tbsp = 119 kcal), dressing (2 tbsp ranch = 129 kcal), peanut butter (2 tbsp = 191 kcal), walnuts (31 g = 200 kcal), granola (60 g = 293 kcal), coffee drinks, dips & sauces, avocado (a whole one = 322 kcal), chocolate (17 g = 100 kcal)",
-   "White page, title \"HARD TO GET WRONG\" (eyeball these), 3×3 photo tiles: apples, eggs, chicken breast, greek yogurt, bananas, broccoli, berries, cucumber, oranges"
+  "hashtags": [
+   "useweightclass",
+   "calorietracking",
+   "caloriedeficit",
+   "macros",
+   "hiddencalories",
+   "portioncontrol"
   ],
-  "caption": "the foods that quietly break your deficit 👀 save this #calorietracking #caloriedeficit #macros",
-  "example_slides": "research/weight-class-slides/out/02-underlog/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "the foods that quietly break your deficit 👀 save this",
+   "i was not counting the oil 😭 which one gets you?",
+   "not saying don't eat them, just log them. numbers from USDA"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook",
+    "instructions": "Add images that are related to this slide, like olive oil being poured into a pan! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "foods i was under-logging without realising 👀",
+     "why my \"deficit\" wasn't working...",
+     "the foods that quietly add up",
+     "calories i forgot to count 😭"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "olive oil",
+    "instructions": "Add images that are related to this slide, like olive oil! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "1 tbsp olive oil = 119 cals",
+     "olive oil: 119 cals 😳",
+     "1. olive oil (1 tbsp olive oil = 119 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "salad dressing",
+    "instructions": "Add images that are related to this slide, like salad dressing! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "2 tbsp ranch = 129 cals",
+     "salad dressing: 129 cals 😳",
+     "2. salad dressing (2 tbsp ranch = 129 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "peanut butter",
+    "instructions": "Add images that are related to this slide, like peanut butter! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "2 tbsp peanut butter = 191 cals",
+     "peanut butter: 191 cals 😳",
+     "3. peanut butter (2 tbsp peanut butter = 191 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "granola",
+    "instructions": "Add images that are related to this slide, like granola! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "60g granola = 293 cals",
+     "granola: 293 cals 😳",
+     "4. granola (60g granola = 293 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "nuts",
+    "instructions": "Add images that are related to this slide, like nuts! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "31g walnuts = 200 cals",
+     "nuts: 200 cals 😳",
+     "5. nuts (31g walnuts = 200 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "avocado",
+    "instructions": "Add images that are related to this slide, like avocado! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "a whole avocado = 322 cals",
+     "avocado: 322 cals 😳",
+     "6. avocado (a whole avocado = 322 cals)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/07.jpg"
+    ]
+   },
+   {
+    "order": 8,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "now i snap my plate in weight class so nothing slips through",
+     "weight class catches the stuff i used to forget 📸",
+     "i log everything in weight class now, oils and all"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "03-higher-lower",
+ "03-higher-lower": {
   "name": "Weight Class · Higher Lower",
-  "format": "slideshow",
-  "mirrors": "Fitatu \"higher vs lower calorie\" (477k plays)",
-  "slide_count": 4,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors Fitatu \"higher vs lower calorie\" (477k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "\"Higher vs lower calorie breakfast\": Croissant 231 kcal → 2 slices of toast 162 kcal",
-   "\"Higher vs lower calorie snacks\": Potato chips 149 kcal → Air-popped popcorn 107 kcal",
-   "\"Higher vs lower calorie bowls\": Granola 293 kcal → Porridge oats 152 kcal",
-   "Weight Class on your phone (real screen) over a food photo · \"every food with its grams\nand calories\" · \"Follow for more food facts\""
+  "hashtags": [
+   "useweightclass",
+   "foodswaps",
+   "caloriedeficit",
+   "nutritionfacts",
+   "healthyswaps",
+   "calorietracking"
   ],
-  "caption": "higher vs lower calorie swaps 🔁 numbers from USDA #caloriedeficit #foodswaps #nutrition",
-  "example_slides": "research/weight-class-slides/out/03-higher-lower/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "higher vs lower calorie swaps 🔁 numbers from USDA",
+   "not banning croissants, just knowing the numbers",
+   "save this for your next grocery run 🛒"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Higher vs lower breakfast",
+    "instructions": "Add images that are related to this slide, like the higher calorie breakfast on top and the lower one underneath! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "higher vs lower calorie swaps you'll actually eat 🔁",
+     "same breakfast vibe, way fewer cals...",
+     "croissant 231 cals vs 2 slices of toast 162 cals",
+     "which one are you picking?"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Higher vs lower snack",
+    "instructions": "Add images that are related to this slide, like the higher calorie snack on top and the lower one underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "potato chips 149 cals vs air-popped popcorn 107 cals (28g each)",
+     "higher vs lower calorie snack 🔁",
+     "potato chips 149 cals ➡️ air-popped popcorn 107 cals (28g each)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Higher vs lower bowl",
+    "instructions": "Add images that are related to this slide, like the higher calorie bowl on top and the lower one underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "granola 293 cals (60g) vs porridge oats 152 cals (40g)",
+     "higher vs lower calorie bowl 🔁",
+     "granola 293 cals (60g) ➡️ porridge oats 152 cals (40g)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "i check stuff like this in weight class, it shows grams and cals for everything",
+     "weight class gives me the numbers from one pic 📸",
+     "the app i use for this is weight class"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/f7/81/4af78131-30ee-5daf-130f-309995bfceee/02-estimate.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "04-100-calories",
+ "04-100-calories": {
   "name": "Weight Class · 100 Calories",
-  "format": "slideshow",
-  "mirrors": "Macro Notes \"100 calories in 10 everyday foods\" (413k plays)",
-  "slide_count": 12,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors Macro Notes \"100 calories in 10 everyday foods\" (413k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "2×2 grid of real food photos, one centred caption: \"100 calories · 10 everyday foods\"",
-   "Same plate, same background: Mandarins · 189 g = 100 kcal",
-   "Same plate, same background: Peanut butter · 17 g = 100 kcal",
-   "Same plate, same background: Porridge (made with water) · 141 g = 100 kcal",
-   "Same plate, same background: Tomatoes · 556 g = 100 kcal",
-   "Same plate, same background: Greek yogurt (0%) · 169 g = 100 kcal",
-   "Same plate, same background: Tortilla chips · 20 g = 100 kcal",
-   "Same plate, same background: Walnuts · 15 g = 100 kcal",
-   "Same plate, same background: Banana · 112 g = 100 kcal",
-   "Same plate, same background: Cucumber · 667 g = 100 kcal",
-   "Same plate, same background: Dark chocolate (70–85%) · 17 g = 100 kcal",
-   "Weight Class on your phone (real screen) over a food photo · \"Search \"Weight Class\"\non the App Store\" · \"weigh it once, it remembers\""
+  "hashtags": [
+   "useweightclass",
+   "100calories",
+   "foodcomparison",
+   "caloriedeficit",
+   "portioncontrol",
+   "calorietracking"
   ],
-  "caption": "what 100 calories looks like across 10 everyday foods 🍽️ #100calories #caloriedeficit #foodcomparison",
-  "example_slides": "research/weight-class-slides/out/04-100-calories/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "what 100 calories looks like across 10 everyday foods 🍽️",
+   "cucumber vs peanut butter is crazy 😭 which surprised you?",
+   "save this for portion checks. numbers from USDA"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook",
+    "instructions": "Add images that are related to this slide, like a few everyday foods side by side! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "what 100 calories actually looks like 👀",
+     "100 calories in 10 everyday foods",
+     "the difference is wild..."
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "mandarins",
+    "instructions": "Add images that are related to this slide, like mandarins! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "mandarins: 189g = 100 cals",
+     "1. mandarins (189g)",
+     "189g of mandarins = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "peanut butter",
+    "instructions": "Add images that are related to this slide, like peanut butter! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "peanut butter: 17g = 100 cals",
+     "2. peanut butter (17g)",
+     "17g of peanut butter = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "porridge (made with water)",
+    "instructions": "Add images that are related to this slide, like porridge (made with water)! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "porridge (made with water): 141g = 100 cals",
+     "3. porridge (made with water) (141g)",
+     "141g of porridge (made with water) = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "tomatoes",
+    "instructions": "Add images that are related to this slide, like tomatoes! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "tomatoes: 556g = 100 cals",
+     "4. tomatoes (556g)",
+     "556g of tomatoes = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "greek yogurt (0%)",
+    "instructions": "Add images that are related to this slide, like greek yogurt (0%)! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "greek yogurt (0%): 169g = 100 cals",
+     "5. greek yogurt (0%) (169g)",
+     "169g of greek yogurt (0%) = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "tortilla chips",
+    "instructions": "Add images that are related to this slide, like tortilla chips! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "tortilla chips: 20g = 100 cals",
+     "6. tortilla chips (20g)",
+     "20g of tortilla chips = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/07.jpg"
+    ]
+   },
+   {
+    "order": 8,
+    "name": "walnuts",
+    "instructions": "Add images that are related to this slide, like walnuts! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "walnuts: 15g = 100 cals",
+     "7. walnuts (15g)",
+     "15g of walnuts = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/08.jpg"
+    ]
+   },
+   {
+    "order": 9,
+    "name": "banana",
+    "instructions": "Add images that are related to this slide, like banana! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "banana: 112g = 100 cals",
+     "8. banana (112g)",
+     "112g of banana = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/09.jpg"
+    ]
+   },
+   {
+    "order": 10,
+    "name": "cucumber",
+    "instructions": "Add images that are related to this slide, like cucumber! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "cucumber: 667g = 100 cals",
+     "9. cucumber (667g)",
+     "667g of cucumber = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/10.jpg"
+    ]
+   },
+   {
+    "order": 11,
+    "name": "dark chocolate (70-85%)",
+    "instructions": "Add images that are related to this slide, like dark chocolate (70-85%)! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "dark chocolate (70-85%): 17g = 100 cals",
+     "10. dark chocolate (70-85%) (17g)",
+     "17g of dark chocolate (70-85%) = 100 calories"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/11.jpg"
+    ]
+   },
+   {
+    "order": 12,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "i stopped guessing portions once i started using weight class",
+     "weight class shows the grams for me, i just snap it 📸",
+     "search weight class on the app store if you want the numbers for your food"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/f7/81/4af78131-30ee-5daf-130f-309995bfceee/02-estimate.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "05-by-meal",
+ "05-by-meal": {
   "name": "Weight Class · By Meal",
-  "format": "slideshow",
-  "mirrors": "@eathealthylookgood healthy vs unhealthy by meal (409k plays)",
-  "slide_count": 9,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors @eathealthylookgood healthy vs unhealthy by meal (409k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "2×2 grid of real food photos, one centred caption: \"healthy breakfast\"",
-   "2×2 grid of real food photos, one centred caption: \"unhealthy breakfast\"",
-   "2×2 grid of real food photos, one centred caption: \"healthy lunch\"",
-   "2×2 grid of real food photos, one centred caption: \"unhealthy lunch\"",
-   "2×2 grid of real food photos, one centred caption: \"healthy snack\"",
-   "2×2 grid of real food photos, one centred caption: \"unhealthy snack\"",
-   "2×2 grid of real food photos, one centred caption: \"healthy dinner\"",
-   "2×2 grid of real food photos, one centred caption: \"unhealthy dinner\"",
-   "Weight Class on your phone (real screen) over a food photo · \"take a pic, let AI do the counting\" · \"Weight Class · free on the App Store\""
+  "hashtags": [
+   "useweightclass",
+   "healthyfood",
+   "whatieatinaday",
+   "calorietracking",
+   "mealideas",
+   "caloriedeficit"
   ],
-  "caption": "healthy vs unhealthy, meal by meal 🍳🍕 #whatieatinaday #healthyfood #calorietracking",
-  "example_slides": "research/weight-class-slides/out/05-by-meal/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "healthy vs unhealthy, meal by meal 🍳🍕 which one are you?",
+   "all foods fit, some just fit easier 😅",
+   "save this for meal ideas 📌"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "healthy breakfast",
+    "instructions": "Add images that are related to this slide, like 4 healthier breakfast ideas in a grid! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "healthy vs unhealthy, meal by meal 🍳🍕",
+     "what i eat vs what i used to eat...",
+     "healthy breakfast ✅"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "unhealthy breakfast",
+    "instructions": "Add images that are related to this slide, like 4 less healthy breakfast foods in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "unhealthy breakfast ❌",
+     "breakfast i used to have every day 😭",
+     "the breakfast that adds up fast"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "healthy lunch",
+    "instructions": "Add images that are related to this slide, like 4 healthier lunch ideas in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "healthy lunch ✅",
+     "lunch ideas that keep me on track",
+     "better lunch"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "unhealthy lunch",
+    "instructions": "Add images that are related to this slide, like 4 less healthy lunch foods in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "unhealthy lunch ❌",
+     "lunch i used to have every day 😭",
+     "the lunch that adds up fast"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "healthy snack",
+    "instructions": "Add images that are related to this slide, like 4 healthier snack ideas in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "healthy snack ✅",
+     "snack ideas that keep me on track",
+     "better snack"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "unhealthy snack",
+    "instructions": "Add images that are related to this slide, like 4 less healthy snack foods in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "unhealthy snack ❌",
+     "snack i used to have every day 😭",
+     "the snack that adds up fast"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "healthy dinner",
+    "instructions": "Add images that are related to this slide, like 4 healthier dinner ideas in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "healthy dinner ✅",
+     "dinner ideas that keep me on track",
+     "better dinner"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/07.jpg"
+    ]
+   },
+   {
+    "order": 8,
+    "name": "unhealthy dinner",
+    "instructions": "Add images that are related to this slide, like 4 less healthy dinner foods in a grid! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "unhealthy dinner ❌",
+     "dinner i used to have every day 😭",
+     "the dinner that adds up fast"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/08.jpg"
+    ]
+   },
+   {
+    "order": 9,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "i don't ban anything, i just snap it in weight class 📸",
+     "take a pic, weight class does the counting",
+     "weight class is how i keep track without overthinking it"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "06-burn-300",
+ "06-burn-300": {
   "name": "Weight Class · Burn 300",
-  "format": "slideshow",
-  "mirrors": "\"5 ways to burn 300 calories\" (248k plays)",
-  "slide_count": 6,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors \"5 ways to burn 300 calories\" (248k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "Full photo with big text: 5 Ways to burn 300 Calories / 60–80 kg · METs from the Compendium of Physical Activities",
-   "Full photo with big text: Yoga / 90 to 120 Minutes",
-   "Full photo with big text: Shopping / 98 to 130 Minutes",
-   "Full photo with big text: Cooking / 112 to 150 Minutes",
-   "Full photo with big text: Sitting / doing nothing / 2.9 to 3.9 Hours",
-   "Full photo with big text: Jogging / 32 to 43 Minutes"
+  "hashtags": [
+   "useweightclass",
+   "burncalories",
+   "fitnesstips",
+   "caloriedeficit",
+   "thatgirl",
+   "healthyhabits"
   ],
-  "caption": "5 ways to burn 300 calories (one of them is doing nothing) 🔥 #calories #fitnesstips #thatgirl",
-  "example_slides": "research/weight-class-slides/out/06-burn-300/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "5 ways to burn 300 calories (one of them is doing nothing) 🔥",
+   "sitting counts?? 😭 which one are you picking",
+   "times for a 60 to 80 kg adult, yours may differ"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook",
+    "instructions": "Add images that are related to this slide, like someone out walking! We've attached one you can use (free Pexels photo), or use your own. Times are from the Compendium of Physical Activities for a 60 to 80 kg adult; keep them as written. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number. Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "5 ways to burn 300 calories (one of them is doing nothing)",
+     "5 ways to burn 300 calories 🔥",
+     "how long it takes to burn 300 cals..."
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "yoga",
+    "instructions": "Add images that are related to this slide, like yoga! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "yoga · 90 to 120 minutes",
+     "yoga: 90 to 120 minutes 😮‍💨",
+     "90 to 120 minutes of yoga"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "shopping",
+    "instructions": "Add images that are related to this slide, like shopping! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "shopping · 98 to 130 minutes",
+     "shopping: 98 to 130 minutes 😮‍💨",
+     "98 to 130 minutes of shopping"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "cooking",
+    "instructions": "Add images that are related to this slide, like cooking! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "cooking · 112 to 150 minutes",
+     "cooking: 112 to 150 minutes 😮‍💨",
+     "112 to 150 minutes of cooking"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "sitting / doing nothing",
+    "instructions": "Add images that are related to this slide, like sitting / doing nothing! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "sitting / doing nothing · 2.9 to 3.9 hours",
+     "sitting / doing nothing: 2.9 to 3.9 hours 😮‍💨",
+     "2.9 to 3.9 hours of sitting / doing nothing"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "jogging",
+    "instructions": "Add images that are related to this slide, like jogging! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "jogging · 32 to 43 minutes",
+     "jogging: 32 to 43 minutes 😮‍💨",
+     "32 to 43 minutes of jogging"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "or skip the math and log what you eat in weight class 📸",
+     "i track the food side in weight class, way easier",
+     "weight class does the counting, i just snap my plate"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "07-plates",
+ "07-plates": {
   "name": "Weight Class · Plates",
-  "format": "slideshow",
-  "mirrors": "same-plate breakfast series, no text (235k plays)",
-  "slide_count": 5,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors same-plate breakfast series, no text (235k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "Your breakfast plate, same plate and same spot every time, no text",
-   "Your breakfast plate, same plate and same spot every time, no text",
-   "Your breakfast plate, same plate and same spot every time, no text",
-   "Your breakfast plate, same plate and same spot every time, no text",
-   "Your breakfast plate, same plate and same spot every time, no text"
+  "hashtags": [
+   "useweightclass",
+   "highproteinbreakfast",
+   "breakfastideas",
+   "whatieat",
+   "proteinbreakfast",
+   "mealideas"
   ],
-  "caption": "high protein breakfasts lately 🍳 (logged in Weight Class) #highproteinbreakfast #breakfastideas #whatieat",
-  "example_slides": "research/weight-class-slides/out/07-plates/",
-  "notes": "The original works because it is ONE plate, ONE spot, real breakfasts. These Pexels photos stand in; shoot your own for posting.",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "high protein breakfasts lately 🍳",
+   "same plate, different breakfast every day. which one would you eat?",
+   "breakfast ideas for when you're bored of eggs (still eggs)"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Plate 1 (hook)",
+    "instructions": "Best with your OWN breakfasts: same plate, same spot, shot from above, 5 different days. The attached photos stand in. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "high protein breakfasts that keep me full till lunch 🍳",
+     "breakfasts lately",
+     "what i eat for breakfast in a deficit"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Plate 2",
+    "instructions": "Another breakfast on the same plate, same spot.",
+    "captions": [
+     "day 2",
+     "another one 🍳",
+     "breakfast 2"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Plate 3",
+    "instructions": "Another breakfast on the same plate, same spot.",
+    "captions": [
+     "day 3",
+     "another one 🍳",
+     "this one's my favourite"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "Plate 4",
+    "instructions": "Another breakfast on the same plate, same spot.",
+    "captions": [
+     "day 4",
+     "another one 🍳",
+     "breakfast 4"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "Plate 5",
+    "instructions": "Another breakfast on the same plate, same spot.",
+    "captions": [
+     "day 5",
+     "another one 🍳",
+     "breakfast 5"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "i snap every plate in weight class so i don't have to guess",
+     "logged them all in weight class 📸",
+     "weight class does the macros, i just take the pic"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "08-old-new",
+ "08-old-new": {
   "name": "Weight Class · Old New",
-  "format": "slideshow",
-  "mirrors": "\"old me vs new me\" myth list (234k plays)",
-  "slide_count": 7,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors \"old me vs new me\" myth list (234k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "OLD ME: Pours oil straight from the bottle, logs nothing | NEW ME: Measures it: 1 tbsp olive oil = 119 kcal",
-   "OLD ME: Logs the salad, not the dressing | NEW ME: Dressing on the side: 2 tbsp ranch = 129 kcal",
-   "OLD ME: \"A spoonful\" of peanut butter | NEW ME: Weighs it: 2 tbsp (32 g) = 191 kcal",
-   "OLD ME: Weighs rice raw, logs it as cooked | NEW ME: 100 g raw = 365 kcal 100 g cooked = 130 kcal",
-   "OLD ME: \"Juice is basically fruit\" | NEW ME: 1 cup OJ = 112 kcal 1 orange = 69 kcal",
-   "OLD ME: Eats a whole avocado, logs \"1 serving\" | NEW ME: Logs what it was: a whole avocado = 322 kcal",
-   "OLD ME: Weighs in every day and panics | NEW ME: Watches the weekly trend, not the daily number"
+  "hashtags": [
+   "useweightclass",
+   "calorietracking",
+   "oldmevsnewme",
+   "caloriedeficit",
+   "portioncontrol",
+   "macros"
   ],
-  "caption": "old me vs new me (calorie tracking edition) 😅 #calorietracking #caloriedeficit #oldmevsnewme",
-  "example_slides": "research/weight-class-slides/out/08-old-new/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "old me vs new me, calorie tracking edition 😅",
+   "the rice one got me for MONTHS 😭",
+   "which one were you guilty of?"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Old vs new: oil",
+    "instructions": "Add images that are related to this slide, like the \"old me\" oil habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "old me vs new me (calorie tracking edition) 😅",
+     "things i did before i actually knew how to track...",
+     "old me: pours oil straight from the bottle / new me: 1 tbsp = 119 cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Old vs new: dressing",
+    "instructions": "Add images that are related to this slide, like the \"old me\" dressing habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "old me: logs the salad, not the dressing / new me: 2 tbsp ranch = 129 cals",
+     "old me: logs the salad, not the dressing 🫠\nnew me: 2 tbsp ranch = 129 cals 😌",
+     "dressing edition: 2 tbsp ranch = 129 cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Old vs new: peanut butter",
+    "instructions": "Add images that are related to this slide, like the \"old me\" peanut butter habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "old me: \"a spoonful\" of peanut butter / new me: 2 tbsp (32g) = 191 cals",
+     "old me: \"a spoonful\" of peanut butter 🫠\nnew me: 2 tbsp (32g) = 191 cals 😌",
+     "peanut butter edition: 2 tbsp (32g) = 191 cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "Old vs new: rice",
+    "instructions": "Add images that are related to this slide, like the \"old me\" rice habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "old me: weighs rice raw, logs it as cooked / new me: 100g raw = 365 cals, 100g cooked = 130",
+     "old me: weighs rice raw, logs it as cooked 🫠\nnew me: 100g raw = 365 cals, 100g cooked = 130 😌",
+     "rice edition: 100g raw = 365 cals, 100g cooked = 130"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "Old vs new: juice",
+    "instructions": "Add images that are related to this slide, like the \"old me\" juice habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "old me: \"juice is basically fruit\" / new me: 1 cup oj = 112 cals, 1 orange = 69",
+     "old me: \"juice is basically fruit\" 🫠\nnew me: 1 cup oj = 112 cals, 1 orange = 69 😌",
+     "juice edition: 1 cup oj = 112 cals, 1 orange = 69"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "Old vs new: avocado",
+    "instructions": "Add images that are related to this slide, like the \"old me\" avocado habit on top and the \"new me\" version underneath! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "old me: eats a whole avocado, logs \"1 serving\" / new me: whole avocado = 322 cals",
+     "old me: eats a whole avocado, logs \"1 serving\" 🫠\nnew me: whole avocado = 322 cals 😌",
+     "avocado edition: whole avocado = 322 cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "CTA: Weight Class",
+    "instructions": "Old me on top (a bathroom scale), new me underneath: the weekly trend in Weight Class. Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "old me: weighs in every day and panics / new me: watches the weekly trend in weight class",
+     "new me just checks the weekly trend in weight class 📉",
+     "weight class shows me the trend so one day doesn't ruin my mood"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/07.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "09-guess",
+ "09-guess": {
   "name": "Weight Class · Guess",
-  "format": "slideshow",
-  "mirrors": "\"guess the calories\" quiz with app answers (97k plays)",
-  "slide_count": 8,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors \"guess the calories\" quiz with app answers (97k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "Let's test your knowledge: guess the calories",
-   "Meal photo · \"First one 👀\"",
-   "Weight Class result screen for this meal (Avocado toast with an egg: 290 kcal, 10P/23C/18F)",
-   "Meal photo · \"2nd one:\"",
-   "Weight Class result screen for this meal (Yogurt bowl: granola, blueberries, honey: 372 kcal, 25P/51C/8F)",
-   "Meal photo · \"3rd one:\"",
-   "Weight Class result screen for this meal (Salmon with asparagus: 450 kcal, 35P/4C/33F)",
-   "Meal photo · \"4th one: leave your guess in the comments ⁉️\""
+  "hashtags": [
+   "useweightclass",
+   "guessthecalories",
+   "calorietracking",
+   "highprotein",
+   "caloriedeficit",
+   "mealideas"
   ],
-  "caption": "guess the calories 👀 answers in the slides, last one is yours #guessthecalories #calorietracking #highprotein",
-  "example_slides": "research/weight-class-slides/out/09-guess/",
-  "notes": "Answer cards are drawn in Weight Class's result-card style from USDA numbers for the stated portions. For posting, replace them with real screenshots of the same meals logged in the app.",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "guess the calories 👀 answers in the slides, last one is yours",
+   "how close did you get? comment your score",
+   "i checked them all in weight class 📸"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook",
+    "instructions": "Add images that are related to this slide, like the meals you'll quiz people on! We've attached one you can use (free Pexels photo), or use your own. The answers are USDA values for these portions: avocado toast = 1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g; yogurt bowl = 0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey; salmon = fillet 150g + asparagus 100g + 1 tbsp olive oil. If your meal differs, use the number Weight Class gives you for it. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "guess the calories 👀",
+     "bet you can't guess these calories",
+     "let's test your knowledge... guess the cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Question 1",
+    "instructions": "Add images that are related to this slide, like avocado toast with an egg! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "first one 👀",
+     "first one 👀 avocado toast with an egg",
+     "number 1, guess 👇"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Answer 1",
+    "instructions": "Best: a screenshot of this meal logged in Weight Class on your phone. The answers are USDA values for these portions: avocado toast = 1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g; yogurt bowl = 0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey; salmon = fillet 150g + asparagus 100g + 1 tbsp olive oil. If your meal differs, use the number Weight Class gives you for it.",
+    "captions": [
+     "290 cals 😳",
+     "avocado toast with an egg: 290 cals · 10g protein · 23g carbs · 18g fat",
+     "answer: 290 cals (weight class)"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c6/7d/c5c67d5b-6ab4-39f5-f4fa-71a299e7543d/01-snap.png/1290x2796bb.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "Question 2",
+    "instructions": "Add images that are related to this slide, like yogurt bowl with granola, blueberries and honey! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "2nd one:",
+     "2nd one: yogurt bowl with granola, blueberries and honey",
+     "number 2, guess 👇"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "Answer 2",
+    "instructions": "Best: a screenshot of this meal logged in Weight Class on your phone. The answers are USDA values for these portions: avocado toast = 1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g; yogurt bowl = 0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey; salmon = fillet 150g + asparagus 100g + 1 tbsp olive oil. If your meal differs, use the number Weight Class gives you for it.",
+    "captions": [
+     "372 cals 😳",
+     "yogurt bowl with granola, blueberries and honey: 372 cals · 25g protein · 51g carbs · 8g fat",
+     "answer: 372 cals (weight class)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "Question 3",
+    "instructions": "Add images that are related to this slide, like salmon with asparagus! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "3rd one:",
+     "3rd one: salmon with asparagus",
+     "number 3, guess 👇"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "Answer 3",
+    "instructions": "Best: a screenshot of this meal logged in Weight Class on your phone. The answers are USDA values for these portions: avocado toast = 1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g; yogurt bowl = 0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey; salmon = fillet 150g + asparagus 100g + 1 tbsp olive oil. If your meal differs, use the number Weight Class gives you for it.",
+    "captions": [
+     "450 cals 😳",
+     "salmon with asparagus: 450 cals · 35g protein · 4g carbs · 33g fat",
+     "answer: 450 cals (weight class)"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/07.jpg"
+    ]
+   },
+   {
+    "order": 8,
+    "name": "Your guess",
+    "instructions": "Add images that are related to this slide, like one more meal for people to guess in the comments! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "4th one: leave your guess in the comments ⁉️",
+     "last one, guess in the comments 👇",
+     "your turn 👀 comment your guess"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/08.jpg"
+    ]
+   }
   ]
  },
- {
-  "key": "10-200-calories",
+ "10-200-calories": {
   "name": "Weight Class · 200 Calories",
-  "format": "slideshow",
-  "mirrors": "\"what 200 calories actually looks like\" cheat sheet (84k plays)",
-  "slide_count": 8,
-  "brief": "Recreate this proven slideshow format for Weight Class (it mirrors \"what 200 calories actually looks like\" cheat sheet (84k plays)). Same order and layout as the example slides; your own photos where you can.",
-  "slides": [
-   "\"200 CALORIES ACTUALLY LOOKS LIKE\" · potatoes ~286 G, popcorn ~52 G, Peanut butter ~33 G, Dark chocolate ~33 G",
-   "\"EVERYDAY FOODS\" · potatoes ~286 G, Cooked rice ~154 G, Cooked pasta ~127 G, porridge ~282 G",
-   "\"BIG PORTIONS\" · popcorn ~52 G, Cherry tomatoes ~1111 G, Carrots ~488 G, Mushrooms ~909 G",
-   "\"SMALL PORTIONS\" · Peanut butter ~33 G, Walnuts ~31 G, Dark chocolate ~33 G, Olive oil ~23 G",
-   "\"VERY DIFFERENT PORTIONS\" · potatoes ~286 G, Peanut butter ~33 G",
-   "\"PROTEIN FOODS\" · greek yogurt ~339 G, chicken breast ~121 G, cottage cheese ~247 G, eggs (about 3) ~140 G",
-   "\"WHICH WOULD YOU PICK?\" · popcorn ~52 G, Walnuts ~31 G",
-   "\"200 CALORIE CHEAT SHEET\" · potatoes ~286 G, Cooked rice ~154 G, popcorn ~52 G, Cherry tomatoes ~1111 G, Peanut butter ~33 G, Walnuts ~31 G, Dark chocolate ~33 G, chicken breast ~121 G"
+  "hashtags": [
+   "useweightclass",
+   "200calories",
+   "volumeeating",
+   "caloriedeficit",
+   "portioncontrol",
+   "foodcomparison"
   ],
-  "caption": "same 200 calories, VERY different portions 🤯 which surprised you? #200calories #caloriedeficit #volumeeating",
-  "example_slides": "research/weight-class-slides/out/10-200-calories/",
-  "notes": "",
-  "rules": [
-   "Use real photos of real food (yours or ones you have the rights to). No AI-generated images.",
-   "App slides must be real screenshots or screen recordings of Weight Class, not mock-ups.",
-   "Keep the numbers exactly as given (they come from USDA FoodData Central). Do not invent calorie counts.",
-   "Disclose the partnership (#ad / paid partnership label) as the platform requires.",
-   "No before/after body claims, no medical claims, no promised weight loss."
+  "descriptions": [
+   "same 200 calories, VERY different portions 🤯 which surprised you?",
+   "volume eating is so real. save this 📌",
+   "numbers from USDA, grams rounded"
+  ],
+  "slides": [
+   {
+    "order": 1,
+    "name": "Hook",
+    "instructions": "Add images that are related to this slide, like potatoes, popcorn, peanut butter, dark chocolate! We've attached one you can use (free Pexels photo), or use your own. Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.",
+    "captions": [
+     "what 200 calories actually looks like 🤯",
+     "same calories, very different portions...",
+     "potatoes 286g vs peanut butter 33g. both 200 cals"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/01.jpg"
+    ]
+   },
+   {
+    "order": 2,
+    "name": "Everyday foods",
+    "instructions": "Add images that are related to this slide, like potatoes, rice cooked, pasta, porridge! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "potatoes 286g, cooked rice 154g, cooked pasta 127g, porridge 282g",
+     "everyday foods, all 200 cals",
+     "carbs edition 🍚"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/02.jpg"
+    ]
+   },
+   {
+    "order": 3,
+    "name": "Big portions",
+    "instructions": "Add images that are related to this slide, like popcorn, cherry tomatoes, carrots, mushrooms! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "popcorn 52g, cherry tomatoes 1.1kg, carrots 488g, mushrooms 909g",
+     "the big portions 😮",
+     "you can eat SO much of these"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/03.jpg"
+    ]
+   },
+   {
+    "order": 4,
+    "name": "Small portions",
+    "instructions": "Add images that are related to this slide, like peanut butter, walnuts, dark chocolate, oil spoon! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "peanut butter 33g, walnuts 31g, dark chocolate 33g, olive oil 23g",
+     "the small portions 😭",
+     "these go fast"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/04.jpg"
+    ]
+   },
+   {
+    "order": 5,
+    "name": "Protein foods",
+    "instructions": "Add images that are related to this slide, like greek yogurt, chicken breast, cottage cheese, eggs! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "greek yogurt 339g, chicken breast 121g, cottage cheese 247g, eggs 140g (about 3)",
+     "protein edition 💪",
+     "all 200 cals, all protein"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/05.jpg"
+    ]
+   },
+   {
+    "order": 6,
+    "name": "Which would you pick?",
+    "instructions": "Add images that are related to this slide, like popcorn, walnuts! We've attached one you can use (free Pexels photo), or use your own.",
+    "captions": [
+     "popcorn 52g or walnuts 31g? both 200 cals",
+     "which would you pick? 🤔",
+     "same 200 calories, pick one"
+    ],
+    "images": [
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/06.jpg"
+    ]
+   },
+   {
+    "order": 7,
+    "name": "CTA: Weight Class",
+    "instructions": "Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. We've attached one of the app's App Store screens you can use instead.",
+    "captions": [
+     "i check portions like this in weight class, just snap it 📸",
+     "weight class gives me the grams so i don't have to guess",
+     "search weight class on the app store, it's what i use"
+    ],
+    "images": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/f7/81/4af78131-30ee-5daf-130f-309995bfceee/02-estimate.png/1290x2796bb.jpg"
+    ]
+   }
   ]
  }
-]
+}
