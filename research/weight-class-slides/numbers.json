@@ -1,0 +1,428 @@
+{
+ "cal100": {
+  "Mandarins": {
+   "fdc": 169105,
+   "usda": "Tangerines, (mandarin oranges), raw",
+   "grams": 189,
+   "kcal": 100
+  },
+  "Peanut butter": {
+   "fdc": 172470,
+   "usda": "Peanut butter, smooth style, without salt",
+   "grams": 17,
+   "kcal": 100
+  },
+  "Porridge (made with water)": {
+   "fdc": 173905,
+   "usda": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+   "grams": 141,
+   "kcal": 100
+  },
+  "Tomatoes": {
+   "fdc": 170457,
+   "usda": "Tomatoes, red, ripe, raw, year round average",
+   "grams": 556,
+   "kcal": 100
+  },
+  "Greek yogurt (0%)": {
+   "fdc": 170894,
+   "usda": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+   "grams": 169,
+   "kcal": 100
+  },
+  "Tortilla chips": {
+   "fdc": 173143,
+   "usda": "Tortilla chips, yellow, plain, salted",
+   "grams": 20,
+   "kcal": 100
+  },
+  "Walnuts": {
+   "fdc": 170187,
+   "usda": "Nuts, walnuts, english",
+   "grams": 15,
+   "kcal": 100
+  },
+  "Banana": {
+   "fdc": 173944,
+   "usda": "Bananas, raw",
+   "grams": 112,
+   "kcal": 100
+  },
+  "Cucumber": {
+   "fdc": 168409,
+   "usda": "Cucumber, with peel, raw",
+   "grams": 667,
+   "kcal": 100
+  },
+  "Dark chocolate (70\u201385%)": {
+   "fdc": 170273,
+   "usda": "Chocolate, dark, 70-85% cacao solids",
+   "grams": 17,
+   "kcal": 100
+  }
+ },
+ "cal200": {
+  "Potatoes (raw)": {
+   "fdc": 170029,
+   "usda": "Potatoes, red, flesh and skin, raw",
+   "grams": 286,
+   "kcal": 200
+  },
+  "Cooked rice": {
+   "fdc": 168878,
+   "usda": "Rice, white, long-grain, regular, enriched, cooked",
+   "grams": 154,
+   "kcal": 200
+  },
+  "Cooked pasta": {
+   "fdc": 169751,
+   "usda": "Pasta, cooked, enriched, with added salt",
+   "grams": 127,
+   "kcal": 200
+  },
+  "Porridge (made with water)": {
+   "fdc": 173905,
+   "usda": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+   "grams": 282,
+   "kcal": 200
+  },
+  "Air-popped popcorn": {
+   "fdc": 170246,
+   "usda": "Snacks, popcorn, air-popped (Unsalted)",
+   "grams": 52,
+   "kcal": 200
+  },
+  "Cherry tomatoes": {
+   "fdc": 170457,
+   "usda": "Tomatoes, red, ripe, raw, year round average",
+   "grams": 1111,
+   "kcal": 200
+  },
+  "Carrots": {
+   "fdc": 170393,
+   "usda": "Carrots, raw",
+   "grams": 488,
+   "kcal": 200
+  },
+  "Mushrooms": {
+   "fdc": 169251,
+   "usda": "Mushrooms, white, raw",
+   "grams": 909,
+   "kcal": 200
+  },
+  "Peanut butter": {
+   "fdc": 172470,
+   "usda": "Peanut butter, smooth style, without salt",
+   "grams": 33,
+   "kcal": 200
+  },
+  "Walnuts": {
+   "fdc": 170187,
+   "usda": "Nuts, walnuts, english",
+   "grams": 31,
+   "kcal": 200
+  },
+  "Dark chocolate": {
+   "fdc": 170273,
+   "usda": "Chocolate, dark, 70-85% cacao solids",
+   "grams": 33,
+   "kcal": 200
+  },
+  "Olive oil": {
+   "fdc": 171413,
+   "usda": "Oil, olive, salad or cooking",
+   "grams": 23,
+   "kcal": 200
+  },
+  "Greek yogurt (0%)": {
+   "fdc": 170894,
+   "usda": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+   "grams": 339,
+   "kcal": 200
+  },
+  "Chicken breast (cooked)": {
+   "fdc": 171477,
+   "usda": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+   "grams": 121,
+   "kcal": 200
+  },
+  "Cottage cheese (2%)": {
+   "fdc": 172182,
+   "usda": "Cheese, cottage, lowfat, 2% milkfat",
+   "grams": 247,
+   "kcal": 200
+  },
+  "Eggs": {
+   "fdc": 171287,
+   "usda": "Egg, whole, raw, fresh",
+   "grams": 140,
+   "kcal": 200
+  }
+ },
+ "swaps": {
+  "Croissant (57 g)": {
+   "fdc": 174987,
+   "usda": "Croissants, butter",
+   "grams": 57,
+   "kcal": 231,
+   "protein": 5,
+   "carbs": 26,
+   "fat": 12
+  },
+  "Toast, 2 slices (56 g)": {
+   "fdc": 174925,
+   "usda": "Bread, white, commercially prepared, toasted",
+   "grams": 56,
+   "kcal": 162,
+   "protein": 5,
+   "carbs": 31,
+   "fat": 2
+  },
+  "Potato chips (28 g)": {
+   "fdc": 169677,
+   "usda": "Snacks, potato chips, plain, salted",
+   "grams": 28,
+   "kcal": 149,
+   "protein": 2,
+   "carbs": 15,
+   "fat": 10
+  },
+  "Air-popped popcorn (28 g)": {
+   "fdc": 170246,
+   "usda": "Snacks, popcorn, air-popped (Unsalted)",
+   "grams": 28,
+   "kcal": 107,
+   "protein": 3,
+   "carbs": 22,
+   "fat": 1
+  },
+  "Granola (60 g)": {
+   "fdc": 171646,
+   "usda": "Cereals ready-to-eat, granola, homemade",
+   "grams": 60,
+   "kcal": 293,
+   "protein": 8,
+   "carbs": 32,
+   "fat": 15
+  },
+  "Rolled oats (40 g dry)": {
+   "fdc": 173904,
+   "usda": "Cereals, oats, regular and quick, not fortified, dry",
+   "grams": 40,
+   "kcal": 152,
+   "protein": 5,
+   "carbs": 27,
+   "fat": 3
+  }
+ },
+ "traps": {
+  "Olive oil, 1 tbsp (13.5 g)": {
+   "fdc": 171413,
+   "usda": "Oil, olive, salad or cooking",
+   "grams": 13.5,
+   "kcal": 119,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 14
+  },
+  "Ranch dressing, 2 tbsp (30 g)": {
+   "fdc": 173592,
+   "usda": "Salad dressing, ranch dressing, regular",
+   "grams": 30,
+   "kcal": 129,
+   "protein": 0,
+   "carbs": 2,
+   "fat": 13
+  },
+  "Peanut butter, 2 tbsp (32 g)": {
+   "fdc": 172470,
+   "usda": "Peanut butter, smooth style, without salt",
+   "grams": 32,
+   "kcal": 191,
+   "protein": 7,
+   "carbs": 7,
+   "fat": 16
+  },
+  "Rice, 100 g raw": {
+   "fdc": 168877,
+   "usda": "Rice, white, long-grain, regular, raw, enriched",
+   "grams": 100,
+   "kcal": 365,
+   "protein": 7,
+   "carbs": 80,
+   "fat": 1
+  },
+  "Rice, 100 g cooked": {
+   "fdc": 168878,
+   "usda": "Rice, white, long-grain, regular, enriched, cooked",
+   "grams": 100,
+   "kcal": 130,
+   "protein": 3,
+   "carbs": 28,
+   "fat": 0
+  },
+  "Orange juice, 1 cup (248 g)": {
+   "fdc": 169098,
+   "usda": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+   "grams": 248,
+   "kcal": 112,
+   "protein": 2,
+   "carbs": 26,
+   "fat": 0
+  },
+  "Orange, 1 medium (140 g)": {
+   "fdc": 169917,
+   "usda": "Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)",
+   "grams": 140,
+   "kcal": 69,
+   "protein": 1,
+   "carbs": 18,
+   "fat": 0
+  },
+  "Avocado, whole (201 g)": {
+   "fdc": 171705,
+   "usda": "Avocados, raw, all commercial varieties",
+   "grams": 201,
+   "kcal": 322,
+   "protein": 4,
+   "carbs": 17,
+   "fat": 29
+  }
+ },
+ "guess": {
+  "Avocado toast with an egg": {
+   "items": [
+    {
+     "fdc": 174925,
+     "usda": "Bread, white, commercially prepared, toasted",
+     "grams": 28,
+     "kcal": 81,
+     "protein": 3,
+     "carbs": 15,
+     "fat": 1,
+     "item": "Toast, 1 slice"
+    },
+    {
+     "fdc": 171705,
+     "usda": "Avocados, raw, all commercial varieties",
+     "grams": 70,
+     "kcal": 112,
+     "protein": 1,
+     "carbs": 6,
+     "fat": 10,
+     "item": "Avocado"
+    },
+    {
+     "fdc": 173423,
+     "usda": "Egg, whole, cooked, fried",
+     "grams": 46,
+     "kcal": 90,
+     "protein": 6,
+     "carbs": 0,
+     "fat": 7,
+     "item": "Fried egg"
+    },
+    {
+     "fdc": 170457,
+     "usda": "Tomatoes, red, ripe, raw, year round average",
+     "grams": 40,
+     "kcal": 7,
+     "protein": 0,
+     "carbs": 2,
+     "fat": 0,
+     "item": "Tomato"
+    }
+   ],
+   "kcal": 290,
+   "protein": 10,
+   "carbs": 23,
+   "fat": 18
+  },
+  "Yogurt bowl: granola, blueberries, honey": {
+   "items": [
+    {
+     "fdc": 170894,
+     "usda": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+     "grams": 200,
+     "kcal": 118,
+     "protein": 20,
+     "carbs": 7,
+     "fat": 1,
+     "item": "Greek yogurt (0%)"
+    },
+    {
+     "fdc": 171646,
+     "usda": "Cereals ready-to-eat, granola, homemade",
+     "grams": 30,
+     "kcal": 147,
+     "protein": 4,
+     "carbs": 16,
+     "fat": 7,
+     "item": "Granola"
+    },
+    {
+     "fdc": 171711,
+     "usda": "Blueberries, raw",
+     "grams": 75,
+     "kcal": 43,
+     "protein": 1,
+     "carbs": 11,
+     "fat": 0,
+     "item": "Blueberries"
+    },
+    {
+     "fdc": 169640,
+     "usda": "Honey",
+     "grams": 21,
+     "kcal": 64,
+     "protein": 0,
+     "carbs": 17,
+     "fat": 0,
+     "item": "Honey, 1 tbsp"
+    }
+   ],
+   "kcal": 372,
+   "protein": 25,
+   "carbs": 51,
+   "fat": 8
+  },
+  "Salmon with asparagus": {
+   "items": [
+    {
+     "fdc": 175168,
+     "usda": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+     "grams": 150,
+     "kcal": 309,
+     "protein": 33,
+     "carbs": 0,
+     "fat": 19,
+     "item": "Salmon fillet"
+    },
+    {
+     "fdc": 168390,
+     "usda": "Asparagus, cooked, boiled, drained",
+     "grams": 100,
+     "kcal": 22,
+     "protein": 2,
+     "carbs": 4,
+     "fat": 0,
+     "item": "Asparagus"
+    },
+    {
+     "fdc": 171413,
+     "usda": "Oil, olive, salad or cooking",
+     "grams": 13.5,
+     "kcal": 119,
+     "protein": 0,
+     "carbs": 0,
+     "fat": 14,
+     "item": "Olive oil, 1 tbsp"
+    }
+   ],
+   "kcal": 450,
+   "protein": 35,
+   "carbs": 4,
+   "fat": 33
+  }
+ }
+}

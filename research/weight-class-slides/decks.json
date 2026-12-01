@@ -1,0 +1,998 @@
+{
+ "01-swaps": {
+  "mirrors": "@eathealthylookgood swap grid (6.2M plays)",
+  "caption": "easy swaps 🍔➡️🥗 which one are you trying? #healthyswaps #caloriedeficit #weightloss #fyp",
+  "slides": [
+   {
+    "layout": "split",
+    "top": {
+     "photo": "burger",
+     "label": "burger"
+    },
+    "bottom": {
+     "photo": "burger_bowl",
+     "label": "burger bowl"
+    }
+   },
+   {
+    "layout": "split",
+    "top": {
+     "photo": "fries",
+     "label": "fries"
+    },
+    "bottom": {
+     "photo": "sweet_potato_fries",
+     "label": "sweet potato fries"
+    }
+   },
+   {
+    "layout": "split",
+    "top": {
+     "photo": "milkshake",
+     "label": "milkshake"
+    },
+    "bottom": {
+     "photo": "smoothie",
+     "label": "banana smoothie"
+    }
+   },
+   {
+    "layout": "split",
+    "top": {
+     "photo": "bubble_tea",
+     "label": "bubble tea"
+    },
+    "bottom": {
+     "photo": "tea",
+     "label": "tea"
+    }
+   },
+   {
+    "layout": "split",
+    "top": {
+     "photo": "cookies",
+     "label": "cookies"
+    },
+    "bottom": {
+     "photo": "oat_cookies",
+     "label": "oat cookies"
+    }
+   },
+   {
+    "layout": "split",
+    "top": {
+     "photo": "gummies",
+     "label": "gummies"
+    },
+    "bottom": {
+     "photo": "frozen_berries",
+     "label": "frozen berries"
+    }
+   },
+   {
+    "layout": "phonecta",
+    "photo": "food_flatlay",
+    "screen": "phone01.png",
+    "headline": "snap it. log it. done.",
+    "cta": "Weight Class · free on the App Store"
+   }
+  ]
+ },
+ "02-underlog": {
+  "mirrors": "\"bloat vs debloat\" two-list cheat sheet (1.2M plays)",
+  "caption": "the foods that quietly break your deficit 👀 save this #calorietracking #caloriedeficit #macros",
+  "slides": [
+   {
+    "layout": "bigtext",
+    "photo": "oil_pour",
+    "dim": true,
+    "box": {
+     "top": 560,
+     "text": "foods people under-log\nvs\nfoods that are hard to get wrong"
+    }
+   },
+   {
+    "layout": "listgrid",
+    "title": "EASY TO UNDER-LOG",
+    "sub": "weigh these",
+    "foot": "calories: USDA FoodData Central",
+    "items": [
+     {
+      "photo": "oil_spoon",
+      "label": "olive oil",
+      "note": "1 tbsp = 119 kcal"
+     },
+     {
+      "photo": "dressing",
+      "label": "dressing",
+      "note": "2 tbsp ranch = 129 kcal"
+     },
+     {
+      "photo": "peanut_butter",
+      "label": "peanut butter",
+      "note": "2 tbsp = 191 kcal"
+     },
+     {
+      "photo": "walnuts",
+      "label": "walnuts",
+      "note": "31 g = 200 kcal"
+     },
+     {
+      "photo": "granola",
+      "label": "granola",
+      "note": "60 g = 293 kcal"
+     },
+     {
+      "photo": "latte",
+      "label": "coffee drinks"
+     },
+     {
+      "photo": "mayo",
+      "label": "dips & sauces"
+     },
+     {
+      "photo": "avocado_whole",
+      "label": "avocado",
+      "note": "a whole one = 322 kcal"
+     },
+     {
+      "photo": "dark_chocolate",
+      "label": "chocolate",
+      "note": "17 g = 100 kcal"
+     }
+    ]
+   },
+   {
+    "layout": "listgrid",
+    "title": "HARD TO GET WRONG",
+    "sub": "eyeball these",
+    "foot": "calories: USDA FoodData Central",
+    "items": [
+     {
+      "photo": "apple",
+      "label": "apples"
+     },
+     {
+      "photo": "eggs",
+      "label": "eggs"
+     },
+     {
+      "photo": "chicken_breast",
+      "label": "chicken breast"
+     },
+     {
+      "photo": "greek_yogurt",
+      "label": "greek yogurt"
+     },
+     {
+      "photo": "banana",
+      "label": "bananas"
+     },
+     {
+      "photo": "broccoli",
+      "label": "broccoli"
+     },
+     {
+      "photo": "strawberries",
+      "label": "berries"
+     },
+     {
+      "photo": "cucumbers",
+      "label": "cucumber"
+     },
+     {
+      "photo": "oranges",
+      "label": "oranges"
+     }
+    ]
+   }
+  ]
+ },
+ "03-higher-lower": {
+  "mirrors": "Fitatu \"higher vs lower calorie\" (477k plays)",
+  "caption": "higher vs lower calorie swaps 🔁 numbers from USDA #caloriedeficit #foodswaps #nutrition",
+  "slides": [
+   {
+    "layout": "compare",
+    "title": "Higher vs lower calorie\nbreakfast",
+    "left": {
+     "photo": "croissant",
+     "name": "Croissant",
+     "kcal": "231 kcal",
+     "detail": "5 g protein · 12 g fat\nper 57 g"
+    },
+    "right": {
+     "photo": "english_muffin",
+     "name": "2 slices of toast",
+     "kcal": "162 kcal",
+     "detail": "5 g protein · 2 g fat\nper 56 g"
+    }
+   },
+   {
+    "layout": "compare",
+    "title": "Higher vs lower calorie\nsnacks",
+    "left": {
+     "photo": "chips",
+     "name": "Potato chips",
+     "kcal": "149 kcal",
+     "detail": "2 g protein · 10 g fat\nper 28 g"
+    },
+    "right": {
+     "photo": "popcorn",
+     "name": "Air-popped popcorn",
+     "kcal": "107 kcal",
+     "detail": "3 g protein · 1 g fat\nper 28 g"
+    }
+   },
+   {
+    "layout": "compare",
+    "title": "Higher vs lower calorie\nbowls",
+    "left": {
+     "photo": "granola",
+     "name": "Granola",
+     "kcal": "293 kcal",
+     "detail": "8 g protein · 15 g fat\nper 60 g"
+    },
+    "right": {
+     "photo": "porridge",
+     "name": "Porridge oats",
+     "kcal": "152 kcal",
+     "detail": "5 g protein · 3 g fat\nper 40 g"
+    }
+   },
+   {
+    "layout": "phonecta",
+    "photo": "food_flatlay",
+    "screen": "phone10.png",
+    "headline": "every food with its grams\nand calories",
+    "cta": "Follow for more food facts"
+   }
+  ]
+ },
+ "04-100-calories": {
+  "mirrors": "Macro Notes \"100 calories in 10 everyday foods\" (413k plays)",
+  "caption": "what 100 calories looks like across 10 everyday foods 🍽️ #100calories #caloriedeficit #foodcomparison",
+  "slides": [
+   {
+    "layout": "grid2",
+    "photos": [
+     "cucumbers",
+     "peanut_butter",
+     "cherry_tomatoes",
+     "dark_chocolate"
+    ],
+    "caption": "100 calories · 10 everyday foods"
+   },
+   {
+    "layout": "plate",
+    "photo": "mandarins",
+    "name": "Mandarins",
+    "amount": "189 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "peanut_butter",
+    "name": "Peanut butter",
+    "amount": "17 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "porridge",
+    "name": "Porridge (made with water)",
+    "amount": "141 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "cherry_tomatoes",
+    "name": "Tomatoes",
+    "amount": "556 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "greek_yogurt",
+    "name": "Greek yogurt (0%)",
+    "amount": "169 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "tortilla_chips",
+    "name": "Tortilla chips",
+    "amount": "20 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "walnuts",
+    "name": "Walnuts",
+    "amount": "15 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "banana",
+    "name": "Banana",
+    "amount": "112 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "cucumbers",
+    "name": "Cucumber",
+    "amount": "667 g = 100 kcal"
+   },
+   {
+    "layout": "plate",
+    "photo": "dark_chocolate",
+    "name": "Dark chocolate (70–85%)",
+    "amount": "17 g = 100 kcal"
+   },
+   {
+    "layout": "phonecta",
+    "photo": "food_flatlay",
+    "screen": "phone10.png",
+    "headline": "Search \"Weight Class\"\non the App Store",
+    "cta": "weigh it once, it remembers"
+   }
+  ]
+ },
+ "05-by-meal": {
+  "mirrors": "@eathealthylookgood healthy vs unhealthy by meal (409k plays)",
+  "caption": "healthy vs unhealthy, meal by meal 🍳🍕 #whatieatinaday #healthyfood #calorietracking",
+  "slides": [
+   {
+    "layout": "grid2",
+    "photos": [
+     "b_yogurt_fruit",
+     "b_eggs_toast",
+     "b_oatmeal_berries",
+     "avocado_toast"
+    ],
+    "caption": "healthy breakfast"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "b_cinnamon_rolls",
+     "b_pancakes",
+     "b_donuts",
+     "croissant"
+    ],
+    "caption": "unhealthy breakfast"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "l_chicken_bowl",
+     "l_steak_asparagus",
+     "l_poke",
+     "chicken_breast"
+    ],
+    "caption": "healthy lunch"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "l_pizza",
+     "l_fastfood",
+     "l_fried_chicken",
+     "fries"
+    ],
+    "caption": "unhealthy lunch"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "s_boiled_eggs",
+     "strawberries",
+     "apple",
+     "greek_yogurt"
+    ],
+    "caption": "healthy snack"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "chips",
+     "s_candy_bar",
+     "s_muffins",
+     "cookies"
+    ],
+    "caption": "unhealthy snack"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "d_salmon_potatoes",
+     "d_stir_fry",
+     "g_salmon_asparagus",
+     "burger_bowl"
+    ],
+    "caption": "healthy dinner"
+   },
+   {
+    "layout": "grid2",
+    "photos": [
+     "d_mac_cheese",
+     "burger",
+     "d_takeout",
+     "milkshake"
+    ],
+    "caption": "unhealthy dinner"
+   },
+   {
+    "layout": "phonecta",
+    "photo": "food_flatlay",
+    "screen": "phone01.png",
+    "headline": "take a pic, let AI do the counting",
+    "cta": "Weight Class · free on the App Store"
+   }
+  ]
+ },
+ "06-burn-300": {
+  "mirrors": "\"5 ways to burn 300 calories\" (248k plays)",
+  "caption": "5 ways to burn 300 calories (one of them is doing nothing) 🔥 #calories #fitnesstips #thatgirl",
+  "slides": [
+   {
+    "layout": "bigtext",
+    "photo": "walk_city",
+    "texts": [
+     {
+      "text": "5\nWays to burn\n300 Calories",
+      "top": 430,
+      "size": 110,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   },
+   {
+    "layout": "bigtext",
+    "photo": "yoga",
+    "texts": [
+     {
+      "text": "Yoga",
+      "top": 90,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "90 to 120\nMinutes",
+      "top": 1050,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   },
+   {
+    "layout": "bigtext",
+    "photo": "shopping",
+    "texts": [
+     {
+      "text": "Shopping",
+      "top": 90,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "98 to 130\nMinutes",
+      "top": 1050,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   },
+   {
+    "layout": "bigtext",
+    "photo": "cooking",
+    "texts": [
+     {
+      "text": "Cooking",
+      "top": 90,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "112 to 150\nMinutes",
+      "top": 1050,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   },
+   {
+    "layout": "bigtext",
+    "photo": "fireplace",
+    "texts": [
+     {
+      "text": "Sitting / doing nothing",
+      "top": 90,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "2.9 to 3.9\nHours",
+      "top": 1050,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   },
+   {
+    "layout": "bigtext",
+    "photo": "jogging",
+    "texts": [
+     {
+      "text": "Jogging",
+      "top": 90,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "32 to 43\nMinutes",
+      "top": 1050,
+      "size": 92,
+      "color": "#F9B8D3"
+     },
+     {
+      "text": "60–80 kg · METs from the Compendium of Physical Activities",
+      "top": 1360,
+      "size": 24,
+      "color": "#fff"
+     }
+    ]
+   }
+  ]
+ },
+ "07-plates": {
+  "mirrors": "same-plate breakfast series, no text (235k plays)",
+  "caption": "high protein breakfasts lately 🍳 (logged in Weight Class) #highproteinbreakfast #breakfastideas #whatieat",
+  "note": "The original works because it is ONE plate, ONE spot, real breakfasts. These Pexels photos stand in; shoot your own for posting.",
+  "slides": [
+   {
+    "layout": "photo",
+    "photo": "plate1"
+   },
+   {
+    "layout": "photo",
+    "photo": "plate2"
+   },
+   {
+    "layout": "photo",
+    "photo": "plate3"
+   },
+   {
+    "layout": "photo",
+    "photo": "plate4"
+   },
+   {
+    "layout": "photo",
+    "photo": "plate5"
+   }
+  ]
+ },
+ "08-old-new": {
+  "mirrors": "\"old me vs new me\" myth list (234k plays)",
+  "caption": "old me vs new me (calorie tracking edition) 😅 #calorietracking #caloriedeficit #oldmevsnewme",
+  "slides": [
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "oil_pour",
+     "text": "Pours oil straight\nfrom the bottle,\nlogs nothing"
+    },
+    "new": {
+     "photo": "oil_spoon",
+     "text": "Measures it:\n1 tbsp olive oil\n= 119 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "salad_drenched",
+     "text": "Logs the salad,\nnot the dressing"
+    },
+    "new": {
+     "photo": "salad_dressing_side",
+     "text": "Dressing on the side:\n2 tbsp ranch\n= 129 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "pb_spoon",
+     "text": "\"A spoonful\" of\npeanut butter"
+    },
+    "new": {
+     "photo": "kitchen_scale",
+     "text": "Weighs it:\n2 tbsp (32 g)\n= 191 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "rice_cooked",
+     "text": "Weighs rice raw,\nlogs it as cooked"
+    },
+    "new": {
+     "photo": "rice_raw",
+     "text": "100 g raw = 365 kcal\n100 g cooked = 130 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "orange_juice",
+     "text": "\"Juice is basically\nfruit\""
+    },
+    "new": {
+     "photo": "oranges",
+     "text": "1 cup OJ = 112 kcal\n1 orange = 69 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "avocado_whole",
+     "text": "Eats a whole avocado,\nlogs \"1 serving\""
+    },
+    "new": {
+     "photo": "avocado_toast",
+     "text": "Logs what it was:\na whole avocado\n= 322 kcal"
+    }
+   },
+   {
+    "layout": "oldnew",
+    "source": "calories: USDA FoodData Central",
+    "old": {
+     "photo": "bathroom_scale",
+     "text": "Weighs in every day\nand panics"
+    },
+    "new": {
+     "app": "phone04.png",
+     "text": "Watches the\nweekly trend,\nnot the daily number"
+    }
+   }
+  ]
+ },
+ "09-guess": {
+  "mirrors": "\"guess the calories\" quiz with app answers (97k plays)",
+  "caption": "guess the calories 👀 answers in the slides, last one is yours #guessthecalories #calorietracking #highprotein",
+  "note": "Answer cards are drawn in Weight Class's result-card style from USDA numbers for the stated portions. For posting, replace them with real screenshots of the same meals logged in the app.",
+  "slides": [
+   {
+    "layout": "quizhook",
+    "text": "Let's test your\nknowledge:\nguess the\ncalories"
+   },
+   {
+    "layout": "quizphoto",
+    "photo": "g_eggs_beef_avocado",
+    "text": "First one 👀"
+   },
+   {
+    "layout": "answer",
+    "photo": "g_eggs_beef_avocado",
+    "meal": "Avocado toast with an egg",
+    "kcal": 290,
+    "p": 10,
+    "c": 23,
+    "f": 18,
+    "counted": "Counted: Toast, 1 slice 28 g · Avocado 70 g · Fried egg 46 g · Tomato 40 g\nUSDA values"
+   },
+   {
+    "layout": "quizphoto",
+    "photo": "g_yogurt_berries",
+    "text": "2nd one:"
+   },
+   {
+    "layout": "answer",
+    "photo": "g_yogurt_berries",
+    "meal": "Yogurt bowl: granola, blueberries, honey",
+    "kcal": 372,
+    "p": 25,
+    "c": 51,
+    "f": 8,
+    "counted": "Counted: Greek yogurt (0%) 200 g · Granola 30 g · Blueberries 75 g · Honey, 1 tbsp 21 g\nUSDA values"
+   },
+   {
+    "layout": "quizphoto",
+    "photo": "g_salmon_asparagus",
+    "text": "3rd one:"
+   },
+   {
+    "layout": "answer",
+    "photo": "g_salmon_asparagus",
+    "meal": "Salmon with asparagus",
+    "kcal": 450,
+    "p": 35,
+    "c": 4,
+    "f": 33,
+    "counted": "Counted: Salmon fillet 150 g · Asparagus 100 g · Olive oil, 1 tbsp 13.5 g\nUSDA values. Not counted: the potato cake and sauce",
+    "note": "snap the whole plate\nto count the rest too"
+   },
+   {
+    "layout": "quizphoto",
+    "photo": "g_omelette",
+    "text": "4th one:\nleave your guess\nin the comments ⁉️"
+   }
+  ]
+ },
+ "10-200-calories": {
+  "mirrors": "\"what 200 calories actually looks like\" cheat sheet (84k plays)",
+  "caption": "same 200 calories, VERY different portions 🤯 which surprised you? #200calories #caloriedeficit #volumeeating",
+  "slides": [
+   {
+    "layout": "cheat",
+    "kicker": "WHAT",
+    "title": "200 CALORIES\nACTUALLY\nLOOKS LIKE",
+    "big": true,
+    "sub": "SAME CALORIES. VERY DIFFERENT PORTIONS.",
+    "cols": 4,
+    "items": [
+     {
+      "photo": "potatoes",
+      "name": "potatoes",
+      "grams": "~286 G"
+     },
+     {
+      "photo": "popcorn",
+      "name": "popcorn",
+      "grams": "~52 G"
+     },
+     {
+      "photo": "peanut_butter",
+      "name": "Peanut butter",
+      "grams": "~33 G"
+     },
+     {
+      "photo": "dark_chocolate",
+      "name": "Dark chocolate",
+      "grams": "~33 G"
+     }
+    ]
+   },
+   {
+    "layout": "cheat",
+    "kicker": "200 CALORIES",
+    "title": "EVERYDAY\nFOODS",
+    "sub": "SAME CALORIES. DIFFERENT PORTIONS.",
+    "items": [
+     {
+      "photo": "potatoes",
+      "name": "potatoes",
+      "grams": "~286 G"
+     },
+     {
+      "photo": "rice_cooked",
+      "name": "Cooked rice",
+      "grams": "~154 G"
+     },
+     {
+      "photo": "pasta",
+      "name": "Cooked pasta",
+      "grams": "~127 G"
+     },
+     {
+      "photo": "porridge",
+      "name": "porridge",
+      "grams": "~282 G"
+     }
+    ],
+    "footTitle": "ALL ≈200 CALORIES",
+    "footSub": "PORTION SIZE CAN LOOK VERY DIFFERENT."
+   },
+   {
+    "layout": "cheat",
+    "kicker": "200 CALORIES",
+    "title": "BIG\nPORTIONS",
+    "sub": "LOWER ENERGY DENSITY",
+    "items": [
+     {
+      "photo": "popcorn",
+      "name": "popcorn",
+      "grams": "~52 G"
+     },
+     {
+      "photo": "cherry_tomatoes",
+      "name": "Cherry tomatoes",
+      "grams": "~1111 G"
+     },
+     {
+      "photo": "carrots",
+      "name": "Carrots",
+      "grams": "~488 G"
+     },
+     {
+      "photo": "mushrooms",
+      "name": "Mushrooms",
+      "grams": "~909 G"
+     }
+    ],
+    "footTitle": "ALL ≈200 CALORIES",
+    "footSub": "FOOD VOLUME CAN VARY A LOT."
+   },
+   {
+    "layout": "cheat",
+    "kicker": "200 CALORIES",
+    "title": "SMALL\nPORTIONS",
+    "sub": "HIGHER ENERGY DENSITY",
+    "items": [
+     {
+      "photo": "peanut_butter",
+      "name": "Peanut butter",
+      "grams": "~33 G"
+     },
+     {
+      "photo": "walnuts",
+      "name": "Walnuts",
+      "grams": "~31 G"
+     },
+     {
+      "photo": "dark_chocolate",
+      "name": "Dark chocolate",
+      "grams": "~33 G"
+     },
+     {
+      "photo": "oil_spoon",
+      "name": "Olive oil",
+      "grams": "~23 G"
+     }
+    ],
+    "footTitle": "ALL ≈200 CALORIES",
+    "footSub": "SMALL PORTIONS. SAME ENERGY."
+   },
+   {
+    "layout": "cheat",
+    "kicker": "SAME CALORIES",
+    "title": "VERY DIFFERENT\nPORTIONS",
+    "sub": "BOTH ≈200 CALORIES",
+    "items": [
+     {
+      "photo": "potatoes",
+      "name": "potatoes",
+      "grams": "~286 G"
+     },
+     {
+      "photo": "peanut_butter",
+      "name": "Peanut butter",
+      "grams": "~33 G"
+     }
+    ],
+    "footTitle": "SAME 200 CALORIES",
+    "footSub": "DIFFERENT PORTION VOLUMES."
+   },
+   {
+    "layout": "cheat",
+    "kicker": "200 CALORIES",
+    "title": "PROTEIN\nFOODS",
+    "sub": "SAME ENERGY. DIFFERENT PORTIONS.",
+    "items": [
+     {
+      "photo": "greek_yogurt",
+      "name": "greek yogurt",
+      "grams": "~339 G"
+     },
+     {
+      "photo": "chicken_breast",
+      "name": "chicken breast",
+      "grams": "~121 G"
+     },
+     {
+      "photo": "cottage_cheese",
+      "name": "cottage cheese",
+      "grams": "~247 G"
+     },
+     {
+      "photo": "eggs",
+      "name": "eggs (about 3)",
+      "grams": "~140 G"
+     }
+    ],
+    "footTitle": "ALL ≈200 CALORIES",
+    "footSub": "PROTEIN CONTENT ALSO VARIES."
+   },
+   {
+    "layout": "cheat",
+    "kicker": "200 CALORIES",
+    "title": "WHICH WOULD\nYOU PICK?",
+    "sub": "SAME ENERGY. DIFFERENT SNACKS.",
+    "items": [
+     {
+      "photo": "popcorn",
+      "name": "popcorn",
+      "grams": "~52 G"
+     },
+     {
+      "photo": "walnuts",
+      "name": "Walnuts",
+      "grams": "~31 G"
+     }
+    ],
+    "footTitle": "BOTH ≈200 CALORIES",
+    "footSub": "WHICH ONE WOULD YOU CHOOSE?"
+   },
+   {
+    "layout": "cheat",
+    "kicker": "SAVE THIS",
+    "title": "200 CALORIE\nCHEAT SHEET",
+    "sub": "8 EVERYDAY FOODS",
+    "cols": 4,
+    "items": [
+     {
+      "photo": "potatoes",
+      "name": "potatoes",
+      "grams": "~286 G"
+     },
+     {
+      "photo": "rice_cooked",
+      "name": "Cooked rice",
+      "grams": "~154 G"
+     },
+     {
+      "photo": "popcorn",
+      "name": "popcorn",
+      "grams": "~52 G"
+     },
+     {
+      "photo": "cherry_tomatoes",
+      "name": "Cherry tomatoes",
+      "grams": "~1111 G"
+     },
+     {
+      "photo": "peanut_butter",
+      "name": "Peanut butter",
+      "grams": "~33 G"
+     },
+     {
+      "photo": "walnuts",
+      "name": "Walnuts",
+      "grams": "~31 G"
+     },
+     {
+      "photo": "dark_chocolate",
+      "name": "Dark chocolate",
+      "grams": "~33 G"
+     },
+     {
+      "photo": "chicken_breast",
+      "name": "chicken breast",
+      "grams": "~121 G"
+     }
+    ],
+    "footTitle": "SAVE FOR LATER",
+    "footSub": "FOLLOW WEIGHT CLASS FOR SIMPLE NUTRITION GUIDES"
+   }
+  ]
+ }
+}
