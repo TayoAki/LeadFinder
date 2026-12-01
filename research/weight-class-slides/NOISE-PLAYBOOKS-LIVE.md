@@ -13,13 +13,14 @@ They are saved as **drafts: not published, not active**. No creator can see them
 | 06 Burn 300 | 27358 | 7 | https://getnoise.com/home/weightclass1/playbooks/27358/edit |
 | 07 Plates | 27359 | 6 | https://getnoise.com/home/weightclass1/playbooks/27359/edit |
 | 08 Old New | 27360 | 7 | https://getnoise.com/home/weightclass1/playbooks/27360/edit |
-| 09 Guess | 27361 | 8 | https://getnoise.com/home/weightclass1/playbooks/27361/edit |
+| 09 Guess | 27361 | 9 | https://getnoise.com/home/weightclass1/playbooks/27361/edit |
 | 10 200 Calories | 27362 | 7 | https://getnoise.com/home/weightclass1/playbooks/27362/edit |
 
 Rebuilt on 2026-12-01 to follow how Noise works (`noise_glossary`, `ideate_playbook`, `noise_facts`). The source is `build_noise.py`, which writes `noise-playbooks.json` and `noise/<deck>/NN.jpg`.
 
 **Slides**
 - **Images:** one image per slide, with no text on it. Noise lays the chosen caption over the image. Comparisons are one split image (top/bottom); grids are one 2x2 image.
+- **Last slide:** a dark card with the Weight Class icon, the name, "free on the App Store" and a real app screen (snap, meal breakdown or weight trend).
 - **Captions:** 3 to 6 options per slide, written like a post, with no em dashes. The hook slide never names the app. The last slide recommends Weight Class plainly.
 - **Instructions:** each slide says what image to add. The first slide also carries the do-not list: no weight-loss promises, no body or before/after pics, no medical claims, no other calorie apps, numbers unchanged, real photos, disclose the partnership.
 

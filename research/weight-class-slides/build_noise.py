@@ -203,13 +203,15 @@ gm = [('plate4', 'avocado toast with an egg', '290 cals · 10g protein · 23g ca
 PORTIONS = ('The answers are USDA values for these portions: avocado toast = 1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g; '
             'yogurt bowl = 0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey; salmon = fillet 150g + asparagus 100g + 1 tbsp olive oil. '
             'If your meal differs, use the number Weight Class gives you for it.')
+PART = ['1 slice of toast 28g + avocado 70g + fried egg 46g + tomato 40g', '0% greek yogurt 200g + granola 30g + blueberries 75g + 1 tbsp honey',
+        'salmon fillet 150g + asparagus 100g + 1 tbsp olive oil']
 s = [dict(name='Hook', img=['plate4', 'g_yogurt_berries', 'g_salmon_asparagus', 'plate1'], instructions=img_note('the meals you\'ll quiz people on') + ' ' + PORTIONS + ' ' + RULES,
           captions=['guess the calories 👀', 'bet you can\'t guess these calories', 'let\'s test your knowledge... guess the cals'])]
 for i, (k, n, ans) in enumerate(gm, 1):
     ordn = ['first one 👀', '2nd one:', '3rd one:'][i - 1]
     s.append(dict(name=f'Question {i}', img=k, instructions=img_note(n), captions=[ordn, f'{ordn} {n}', f'number {i}, guess 👇']))
     s.append(dict(name=f'Answer {i}', img=k,
-                  instructions='Best: a screenshot of this meal logged in Weight Class on your phone. ' + PORTIONS,
+                  instructions='Best: a screenshot of this meal logged in Weight Class on your phone. The answer is the USDA value for: ' + PART[i - 1] + '. If your meal differs, use the number Weight Class gives you for it.',
                   captions=[f'{ans.split(" · ")[0]} 😳', f'{n}: {ans}', f'answer: {ans.split(" · ")[0]} (weight class)']))
 s.append(dict(name='Your guess', img='plate1', instructions=img_note('one more meal for people to guess in the comments'),
               captions=['4th one: leave your guess in the comments ⁉️', 'last one, guess in the comments 👇', 'your turn 👀 comment your guess']))
