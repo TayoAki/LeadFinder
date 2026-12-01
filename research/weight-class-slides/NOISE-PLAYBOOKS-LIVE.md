@@ -32,7 +32,11 @@ Rebuilt on 2026-12-01 to follow how Noise works (`noise_glossary`, `ideate_playb
 
 **Check:** `preview_publish_playbook` passes for all 10 (no blocks).
 
-**Still to do (needs an OK):**
-- Publish and activate the playbooks.
-- Switch the campaign from Gold+ to All Creators.
-- Remove old empty drafts 27280, 27321, 27349 and 27352. Deleting a playbook is only possible in the classic dashboard.
+**Done on 2026-12-01 (approved):**
+- All 10 playbooks are published.
+- Campaign 21610 is open to All Creators. The rest of its setup is unchanged: US, TikTok, about $50 a day, creator approval off.
+
+**Still to do:**
+- Add a payment method on the Noise Billing page (https://getnoise.com/home/weightclass1/billing). Only the brand can do this, and Noise blocks activation until it is done.
+- Then activate the playbooks and the campaign.
+- Optionally, delete the old empty drafts 27280, 27321, 27349 and 27352. This is only possible in the classic dashboard.
