@@ -2,3 +2,5 @@ vids/
 frames/*/[0-9]*.jpg
 raw/
 slides/*/[0-9]*.jpg
+page/f/
+page/remember-reels.html
