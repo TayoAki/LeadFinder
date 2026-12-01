@@ -266,3 +266,45 @@ Voiceover: "…not refined. But belted wool coats look clean and expensive… pa
 - No made-up reviews or "sold out" claims.
 - Check sounds are licensed for commercial use.
 - Don't copy any of these accounts' faces, sets or words. Copy the structure only.
+
+---
+
+## Part 2: do the same accounts post slides (carousels)? (pulled 2026-12-01, `pull_slides.py` → `slides.json`)
+
+**Instagram doesn't show view counts on carousels.** So carousels are judged on likes plus comments:
+- against the account's median carousel engagement;
+- against its median reel engagement.
+
+The outlier bar is at least 3× the carousel median and at least 1,000 engagements. Slide images for the top carousels are in `slides/<account>_<code>/`.
+
+**Result: only 2 of the 8 accounts posted carousels in the last 30 days, and none is an outlier.**
+- **sophielouisesdiary:** 5 carousels, 8 reels.
+- **layrandlayr:** 3 carousels, 28 reels.
+- **The other 6** (zuri_ladiva, gloriasinclair.cs, blaircroizer, iamfacelesszara, theeliseadams, withninarose) posted reels only.
+
+| Account | Post | Date | Slides | Likes | Comments | × carousel median | × reel median | What it is |
+|---|---|---|---|---|---|---|---|---|
+| sophielouisesdiary | [Df5MTzNDESL](https://www.instagram.com/p/Df5MTzNDESL/) | Nov 18 | 11 | 13,517 | 114 | 2.3 | 2.6 | "St Moritz outfits": snowy-trip outfit photo dump (fur coats, cream knits, gondola, hotel interiors) |
+| sophielouisesdiary | [DgLA2ruDIoV](https://www.instagram.com/p/DgLA2ruDIoV/) | Nov 25 | 3 | 8,762 | 93 | 1.5 | 1.7 | "The prettiest time of year" festive photos |
+| sophielouisesdiary | [DfxSp56DMMo](https://www.instagram.com/p/DfxSp56DMMo/) | Nov 15 | 5 | 5,720 | 173 | 1.0 | 1.1 | Festive London outfit, "Comment SHOP" |
+| sophielouisesdiary | [DfPzM4EjHwQ](https://www.instagram.com/p/DfPzM4EjHwQ/) | Nov 2 | 5 | 4,662 | 315 | 0.8 | 0.9 | Tweed autumn outfit, "Comment SHOP" (most comments) |
+| sophielouisesdiary | [DgVde1pjHls](https://www.instagram.com/p/DgVde1pjHls/) | Nov 29 | 12 | 4,033 | 170 | 0.7 | 0.8 | Countryside hotel trip dump (a hotel partnership) |
+| layrandlayr | [Dfo0nsdDCMB](https://www.instagram.com/p/Dfo0nsdDCMB/) | Nov 12 | 8 | 987 | 1 | 1.2 | 0.31 | "Colour combinations you need to try": cover photo, 6 flat-lay palettes, product end card |
+| layrandlayr | [DfmLzW4jOBe](https://www.instagram.com/p/DfmLzW4jOBe/) | Nov 11 | 7 | 821 | 2 | 1.0 | 0.26 | Detachable collar product carousel |
+| layrandlayr | [DfzviKpDRSc](https://www.instagram.com/p/DfzviKpDRSc/) | Nov 16 | 2 | 682 | 0 | 0.8 | 0.21 | Collar in Soft Blue, 2 photos |
+
+### What this shows
+- **On Instagram, these accounts grow with reels; slides are a side format.**
+  - layrandlayr's carousels get about a quarter to a third of the engagement of its reels.
+  - sophielouisesdiary's carousels roughly match her reels, and the travel outfit dump does best (2.6× her reel median).
+- **The best slide post is real travel outfits, not a guide.** It's 11 aspirational outfit photos in one location ("St Moritz outfits" in small script on slide 1).
+- **layrandlayr's carousel is a clean template worth copying for a Noise slideshow:**
+
+  | Slide | Content |
+  |---|---|
+  | 1 | Lifestyle photo with the hook "Colour combinations you need to try." |
+  | 2–7 | One flat lay per palette: knit + shirt collar + trousers + bag + shoes + earrings, on a cream background, with the palette name at the top ("CHOCOLATE / SOFT BLUE", "CHARCOAL / BURGUNDY"…) |
+  | 8 | Product end card: "One finishing layer. Six ways to style it." and the website |
+
+  On Instagram it under-performs their reels. The structure is still exactly what Noise posts look like (one image plus a caption per slide), and flat lays need no model, so they can be **real Bogey Baby products** shot on a table.
+- **Caveat:** this covers Instagram only and these 8 accounts only. Slideshows do far better on TikTok (photo mode) than Instagram carousels, and TikTok is where the Noise campaign runs. To find slide outliers that matter for Noise, check the same accounts' TikTok photo posts, or search TikTok photo mode for these formats.
