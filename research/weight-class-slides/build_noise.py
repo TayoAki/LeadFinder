@@ -26,7 +26,21 @@ def tile(key, size):
         return ImageOps.pad(im, size, Image.LANCZOS, color=(244, 241, 236))
     return ImageOps.fit(Image.open(WC + 'photos/' + key + '.jpg').convert('RGB'), size, Image.LANCZOS)
 
+FONT = WC + 'fonts/montserrat-latin-600-normal.woff'
+def cta_card(screen):
+    """CTA slide: Weight Class icon + name + 'free on the App Store' on top, the real app screen below."""
+    from PIL import ImageDraw, ImageFont
+    bg = (19, 19, 21); c = Image.new('RGB', (W, HT), bg); d = ImageDraw.Draw(c)
+    icon = Image.open(WC + 'app/icon.png').convert('L').resize((132, 132), Image.LANCZOS).point(lambda v: 0 if v < 70 else min(255, int((v - 70) * 255 / 150)))  # white line art: brightness as mask, drops the grey tile
+    big, small = ImageFont.truetype(FONT, 76), ImageFont.truetype(FONT, 34)
+    name = 'Weight Class'; tw = d.textlength(name, font=big); x0 = int((W - (132 + 28 + tw)) / 2)
+    c.paste((255, 255, 255), (x0, 70, x0 + 132, 202), icon); d.text((x0 + 132 + 28, 136), name, font=big, fill='white', anchor='lm')
+    sub = 'free on the App Store'; d.text((W / 2, 250), sub, font=small, fill=(170, 170, 176), anchor='mm')
+    ph = Image.open(WC + 'app/' + screen).convert('RGB'); h = HT - 300; ph = ph.resize((int(ph.width * h / ph.height), h), Image.LANCZOS)
+    c.paste(ph, ((W - ph.width) // 2, 300)); return c
+
 def compose(spec):
+    if isinstance(spec, str) and spec.startswith('cta:'): return cta_card(spec[4:])
     """spec: 'key' (full), ['a','b'] (split top/bottom), ['a','b','c','d'] (2x2)."""
     c = Image.new('RGB', (W, HT), 'white')
     if isinstance(spec, str): c.paste(tile(spec, (W, HT)), (0, 0))
@@ -39,8 +53,8 @@ def compose(spec):
 
 RULES = ("Do not: promise weight loss, show bodies or before/after pics, make medical claims, name other calorie apps, "
          "or change any number (calories are from USDA FoodData Central). Use real photos, no AI food. Disclose the paid partnership.")
-CTA_HOW = ("Show Weight Class on your phone: a screenshot or screen recording of you snapping one of your own meals. "
-           "We've attached one of the app's App Store screens you can use instead.")
+CTA_HOW = ("Last slide = the app. Use the attached card (the Weight Class logo, name and a real app screen) as is, "
+           "or swap in a screenshot from your own phone that shows the Weight Class name or logo. Pick a caption that names Weight Class.")
 def img_note(what): return f"Add images that are related to this slide, like {what}! We've attached one you can use (free Pexels photo), or use your own."
 
 D = {}
@@ -54,7 +68,7 @@ s = [dict(name='Hook: swap 1', img=['burger', 'burger_bowl'], instructions=img_n
 for i, (a, b, la, lb) in enumerate(sw[1:], 2):
     s.append(dict(name=f'Swap {i}', img=[a, b], instructions=img_note(f'{la} on top and {lb} underneath'),
                   captions=[f'{la} ➡️ {lb}', f'{i}. {la} → {lb}', f'swap {la} for {lb}']))
-s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
               captions=['and i log every swap in weight class, just snap a pic 📸', 'the app i track it all in is called weight class',
                         'weight class does the counting for me, i just take a pic']))
 D['01-swaps'] = dict(name='Weight Class · Swaps', slides=s,
@@ -71,7 +85,7 @@ s = [dict(name='Hook', img='oil_pour', instructions=img_note('olive oil being po
                     'calories i forgot to count 😭'])]
 for i, (k, n, fact) in enumerate(ul, 2):
     s.append(dict(name=n, img=k, instructions=img_note(n), captions=[fact, f'{n}: {fact.split(" = ")[1]} 😳', f'{i - 1}. {n} ({fact})']))
-s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
               captions=['now i snap my plate in weight class so nothing slips through', 'weight class catches the stuff i used to forget 📸',
                         'i log everything in weight class now, oils and all']))
 D['02-underlog'] = dict(name='Weight Class · Underlog', slides=s,
@@ -88,7 +102,7 @@ for i, (a, b, meal, fact) in enumerate(hl):
     c = [fact, f'higher vs lower calorie {meal} 🔁', f'{fact.split(" vs ")[0]} ➡️ {fact.split(" vs ")[1]}']
     if i == 0: c = ['higher vs lower calorie swaps you\'ll actually eat 🔁', 'same breakfast vibe, way fewer cals...', fact, 'which one are you picking?']
     s.append(dict(name=f'Higher vs lower {meal}', img=[a, b], instructions=img_note(f'the higher calorie {meal} on top and the lower one underneath') + (' ' + RULES if i == 0 else ''), captions=c))
-s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone10.png', instructions=CTA_HOW,
               captions=['i check stuff like this in weight class, it shows grams and cals for everything', 'weight class gives me the numbers from one pic 📸',
                         'the app i use for this is weight class']))
 D['03-higher-lower'] = dict(name='Weight Class · Higher Lower', slides=s,
@@ -104,7 +118,7 @@ s = [dict(name='Hook', img=['cucumbers', 'peanut_butter', 'cherry_tomatoes', 'da
           captions=['what 100 calories actually looks like 👀', '100 calories in 10 everyday foods', 'the difference is wild...'])]
 for i, (k, n, g) in enumerate(c100, 1):
     s.append(dict(name=n, img=k, instructions=img_note(n), captions=[f'{n}: {g} = 100 cals', f'{i}. {n} ({g})', f'{g} of {n} = 100 calories']))
-s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone10.png', instructions=CTA_HOW,
               captions=['i stopped guessing portions once i started using weight class', 'weight class shows the grams for me, i just snap it 📸',
                         'search weight class on the app store if you want the numbers for your food']))
 D['04-100-calories'] = dict(name='Weight Class · 100 Calories', slides=s,
@@ -125,7 +139,7 @@ for meal, good, bad in bm:
                             [f'healthy {meal} ✅', f'{meal} ideas that keep me on track', f'better {meal}'])))
     s.append(dict(name=f'unhealthy {meal}', img=bad, instructions=img_note(f'4 less healthy {meal} foods in a grid'),
                   captions=[f'unhealthy {meal} ❌', f'{meal} i used to have every day 😭', f'the {meal} that adds up fast']))
-s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
               captions=['i don\'t ban anything, i just snap it in weight class 📸', 'take a pic, weight class does the counting',
                         'weight class is how i keep track without overthinking it']))
 D['05-by-meal'] = dict(name='Weight Class · By Meal', slides=s,
@@ -140,7 +154,7 @@ s = [dict(name='Hook', img='walk_city', instructions=img_note('someone out walki
           captions=['5 ways to burn 300 calories (one of them is doing nothing)', '5 ways to burn 300 calories 🔥', 'how long it takes to burn 300 cals...'])]
 for k, n, t in bn:
     s.append(dict(name=n, img=k, instructions=img_note(n), captions=[f'{n} · {t}', f'{n}: {t} 😮‍💨', f'{t} of {n}']))
-s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
               captions=['or skip the math and log what you eat in weight class 📸', 'i track the food side in weight class, way easier',
                         'weight class does the counting, i just snap my plate']))
 D['06-burn-300'] = dict(name='Weight Class · Burn 300', slides=s,
@@ -154,7 +168,7 @@ s = [dict(name='Plate 1 (hook)', img='plate1', instructions='Best with your OWN 
           captions=['high protein breakfasts that keep me full till lunch 🍳', 'breakfasts lately', 'what i eat for breakfast in a deficit'])]
 for i, k in enumerate(pl[1:], 2):
     s.append(dict(name=f'Plate {i}', img=k, instructions='Another breakfast on the same plate, same spot.', captions=[f'day {i}', 'another one 🍳', 'this one\'s my favourite' if i == 3 else f'breakfast {i}']))
-s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
               captions=['i snap every plate in weight class so i don\'t have to guess', 'logged them all in weight class 📸',
                         'weight class does the macros, i just take the pic']))
 D['07-plates'] = dict(name='Weight Class · Plates', slides=s,
@@ -175,7 +189,7 @@ for i, (a, b, fact, n) in enumerate(on):
     c = [fact, f'{old} 🫠\n{new} 😌', f'{n} edition: {new.replace("new me: ", "")}']
     if i == 0: c = ['old me vs new me (calorie tracking edition) 😅', 'things i did before i actually knew how to track...', fact]
     s.append(dict(name=f'Old vs new: {n}', img=[a, b], instructions=img_note(f'the "old me" {n} habit on top and the "new me" version underneath') + (' ' + RULES if i == 0 else ''), captions=c))
-s.append(dict(name='CTA: Weight Class', img=['bathroom_scale', 'app:phone04.png'], instructions='Old me on top (a bathroom scale), new me underneath: the weekly trend in Weight Class. ' + CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone04.png', instructions=CTA_HOW,
               captions=['old me: weighs in every day and panics / new me: watches the weekly trend in weight class', 'new me just checks the weekly trend in weight class 📉',
                         'weight class shows me the trend so one day doesn\'t ruin my mood']))
 D['08-old-new'] = dict(name='Weight Class · Old New', slides=s,
@@ -194,11 +208,14 @@ s = [dict(name='Hook', img=['plate4', 'g_yogurt_berries', 'g_salmon_asparagus', 
 for i, (k, n, ans) in enumerate(gm, 1):
     ordn = ['first one 👀', '2nd one:', '3rd one:'][i - 1]
     s.append(dict(name=f'Question {i}', img=k, instructions=img_note(n), captions=[ordn, f'{ordn} {n}', f'number {i}, guess 👇']))
-    s.append(dict(name=f'Answer {i}', img='app:snap' if i == 1 else k,
+    s.append(dict(name=f'Answer {i}', img=k,
                   instructions='Best: a screenshot of this meal logged in Weight Class on your phone. ' + PORTIONS,
                   captions=[f'{ans.split(" · ")[0]} 😳', f'{n}: {ans}', f'answer: {ans.split(" · ")[0]} (weight class)']))
 s.append(dict(name='Your guess', img='plate1', instructions=img_note('one more meal for people to guess in the comments'),
               captions=['4th one: leave your guess in the comments ⁉️', 'last one, guess in the comments 👇', 'your turn 👀 comment your guess']))
+s.append(dict(name='CTA: Weight Class', img='cta:phone01.png', instructions=CTA_HOW,
+              captions=['i check mine in weight class, just snap the plate 📸', 'the app that gave me the answers is weight class',
+                        'weight class does the guessing for me now']))
 D['09-guess'] = dict(name='Weight Class · Guess', slides=s,
   hashtags=['weightclassapp', 'guessthecalories', 'calorietracking', 'highprotein', 'caloriedeficit', 'mealideas'],
   descriptions=['guess the calories 👀 answers in the slides, last one is yours', 'how close did you get? comment your score',
@@ -215,7 +232,7 @@ grp = [('Hook', ['potatoes', 'popcorn', 'peanut_butter', 'dark_chocolate'], ['wh
 s = []
 for i, (n, ks, c) in enumerate(grp):
     s.append(dict(name=n, img=ks, instructions=img_note(', '.join(k.replace('_', ' ') for k in ks)) + (' ' + RULES if i == 0 else ''), captions=c))
-s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW,
+s.append(dict(name='CTA: Weight Class', img='cta:phone10.png', instructions=CTA_HOW,
               captions=['i check portions like this in weight class, just snap it 📸', 'weight class gives me the grams so i don\'t have to guess',
                         'search weight class on the app store, it\'s what i use']))
 D['10-200-calories'] = dict(name='Weight Class · 200 Calories', slides=s,
