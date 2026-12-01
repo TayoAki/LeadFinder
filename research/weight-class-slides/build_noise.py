@@ -58,7 +58,7 @@ s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
               captions=['and i log every swap in weight class, just snap a pic 📸', 'the app i track it all in is called weight class',
                         'weight class does the counting for me, i just take a pic']))
 D['01-swaps'] = dict(name='Weight Class · Swaps', slides=s,
-  hashtags=['useweightclass', 'healthyswaps', 'foodswaps', 'caloriedeficit', 'calorietracking', 'healthyeating'],
+  hashtags=['weightclassapp', 'healthyswaps', 'foodswaps', 'caloriedeficit', 'calorietracking', 'swapsnotsnacks'],
   descriptions=['easy swaps 🍔➡️🥗 which one are you trying first?', 'swaps that made my deficit so much easier, save this for later',
                 'small swaps > strict diets. which one surprised you?'])
 
@@ -75,7 +75,7 @@ s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
               captions=['now i snap my plate in weight class so nothing slips through', 'weight class catches the stuff i used to forget 📸',
                         'i log everything in weight class now, oils and all']))
 D['02-underlog'] = dict(name='Weight Class · Underlog', slides=s,
-  hashtags=['useweightclass', 'calorietracking', 'caloriedeficit', 'macros', 'hiddencalories', 'portioncontrol'],
+  hashtags=['weightclassapp', 'calorietracking', 'caloriedeficit', 'macros', 'hiddencalories', 'portioncontrol'],
   descriptions=['the foods that quietly break your deficit 👀 save this', 'i was not counting the oil 😭 which one gets you?',
                 'not saying don\'t eat them, just log them. numbers from USDA'])
 
@@ -92,7 +92,7 @@ s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW
               captions=['i check stuff like this in weight class, it shows grams and cals for everything', 'weight class gives me the numbers from one pic 📸',
                         'the app i use for this is weight class']))
 D['03-higher-lower'] = dict(name='Weight Class · Higher Lower', slides=s,
-  hashtags=['useweightclass', 'foodswaps', 'caloriedeficit', 'nutritionfacts', 'healthyswaps', 'calorietracking'],
+  hashtags=['weightclassapp', 'foodswaps', 'caloriedeficit', 'nutritionfacts', 'healthyswaps', 'calorietracking'],
   descriptions=['higher vs lower calorie swaps 🔁 numbers from USDA', 'not banning croissants, just knowing the numbers',
                 'save this for your next grocery run 🛒'])
 
@@ -108,7 +108,7 @@ s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW
               captions=['i stopped guessing portions once i started using weight class', 'weight class shows the grams for me, i just snap it 📸',
                         'search weight class on the app store if you want the numbers for your food']))
 D['04-100-calories'] = dict(name='Weight Class · 100 Calories', slides=s,
-  hashtags=['useweightclass', '100calories', 'foodcomparison', 'caloriedeficit', 'portioncontrol', 'calorietracking'],
+  hashtags=['weightclassapp', '100calories', 'foodcomparison', 'caloriedeficit', 'portioncontrol', 'calorietracking'],
   descriptions=['what 100 calories looks like across 10 everyday foods 🍽️', 'cucumber vs peanut butter is crazy 😭 which surprised you?',
                 'save this for portion checks. numbers from USDA'])
 
@@ -129,7 +129,7 @@ s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
               captions=['i don\'t ban anything, i just snap it in weight class 📸', 'take a pic, weight class does the counting',
                         'weight class is how i keep track without overthinking it']))
 D['05-by-meal'] = dict(name='Weight Class · By Meal', slides=s,
-  hashtags=['useweightclass', 'healthyfood', 'whatieatinaday', 'calorietracking', 'mealideas', 'caloriedeficit'],
+  hashtags=['weightclassapp', 'healthyvsunhealthy', 'whatieatinaday', 'calorietracking', 'mealideas', 'caloriedeficit'],
   descriptions=['healthy vs unhealthy, meal by meal 🍳🍕 which one are you?', 'all foods fit, some just fit easier 😅',
                 'save this for meal ideas 📌'])
 
@@ -144,7 +144,7 @@ s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
               captions=['or skip the math and log what you eat in weight class 📸', 'i track the food side in weight class, way easier',
                         'weight class does the counting, i just snap my plate']))
 D['06-burn-300'] = dict(name='Weight Class · Burn 300', slides=s,
-  hashtags=['useweightclass', 'burncalories', 'fitnesstips', 'caloriedeficit', 'thatgirl', 'healthyhabits'],
+  hashtags=['weightclassapp', 'burncalories', 'fitnesstips', 'caloriedeficit', 'thatgirl', 'healthyhabits'],
   descriptions=['5 ways to burn 300 calories (one of them is doing nothing) 🔥', 'sitting counts?? 😭 which one are you picking',
                 'times for a 60 to 80 kg adult, yours may differ'])
 
@@ -158,7 +158,7 @@ s.append(dict(name='CTA: Weight Class', img='app:snap', instructions=CTA_HOW,
               captions=['i snap every plate in weight class so i don\'t have to guess', 'logged them all in weight class 📸',
                         'weight class does the macros, i just take the pic']))
 D['07-plates'] = dict(name='Weight Class · Plates', slides=s,
-  hashtags=['useweightclass', 'highproteinbreakfast', 'breakfastideas', 'whatieat', 'proteinbreakfast', 'mealideas'],
+  hashtags=['weightclassapp', 'highproteinbreakfast', 'breakfastideas', 'whatieat', 'proteinbreakfast', 'mealideas'],
   descriptions=['high protein breakfasts lately 🍳', 'same plate, different breakfast every day. which one would you eat?',
                 'breakfast ideas for when you\'re bored of eggs (still eggs)'])
 
@@ -179,7 +179,7 @@ s.append(dict(name='CTA: Weight Class', img=['bathroom_scale', 'app:phone04.png'
               captions=['old me: weighs in every day and panics / new me: watches the weekly trend in weight class', 'new me just checks the weekly trend in weight class 📉',
                         'weight class shows me the trend so one day doesn\'t ruin my mood']))
 D['08-old-new'] = dict(name='Weight Class · Old New', slides=s,
-  hashtags=['useweightclass', 'calorietracking', 'oldmevsnewme', 'caloriedeficit', 'portioncontrol', 'macros'],
+  hashtags=['weightclassapp', 'calorietracking', 'oldmevsnewme', 'caloriedeficit', 'portioncontrol', 'macros'],
   descriptions=['old me vs new me, calorie tracking edition 😅', 'the rice one got me for MONTHS 😭', 'which one were you guilty of?'])
 
 # 9 Guess the calories (97k plays). Answers: USDA values for the stated portions
@@ -200,7 +200,7 @@ for i, (k, n, ans) in enumerate(gm, 1):
 s.append(dict(name='Your guess', img='plate1', instructions=img_note('one more meal for people to guess in the comments'),
               captions=['4th one: leave your guess in the comments ⁉️', 'last one, guess in the comments 👇', 'your turn 👀 comment your guess']))
 D['09-guess'] = dict(name='Weight Class · Guess', slides=s,
-  hashtags=['useweightclass', 'guessthecalories', 'calorietracking', 'highprotein', 'caloriedeficit', 'mealideas'],
+  hashtags=['weightclassapp', 'guessthecalories', 'calorietracking', 'highprotein', 'caloriedeficit', 'mealideas'],
   descriptions=['guess the calories 👀 answers in the slides, last one is yours', 'how close did you get? comment your score',
                 'i checked them all in weight class 📸'])
 
@@ -219,7 +219,7 @@ s.append(dict(name='CTA: Weight Class', img='app:estimate', instructions=CTA_HOW
               captions=['i check portions like this in weight class, just snap it 📸', 'weight class gives me the grams so i don\'t have to guess',
                         'search weight class on the app store, it\'s what i use']))
 D['10-200-calories'] = dict(name='Weight Class · 200 Calories', slides=s,
-  hashtags=['useweightclass', '200calories', 'volumeeating', 'caloriedeficit', 'portioncontrol', 'foodcomparison'],
+  hashtags=['weightclassapp', '200calories', 'volumeeating', 'caloriedeficit', 'portioncontrol', 'foodcomparison'],
   descriptions=['same 200 calories, VERY different portions 🤯 which surprised you?', 'volume eating is so real. save this 📌',
                 'numbers from USDA, grams rounded'])
 

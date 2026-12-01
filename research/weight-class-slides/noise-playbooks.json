@@ -2,12 +2,12 @@
  "01-swaps": {
   "name": "Weight Class · Swaps",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "healthyswaps",
    "foodswaps",
    "caloriedeficit",
    "calorietracking",
-   "healthyeating"
+   "swapsnotsnacks"
   ],
   "descriptions": [
    "easy swaps 🍔➡️🥗 which one are you trying first?",
@@ -26,7 +26,7 @@
      "starting with burger ➡️ burger bowl"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/01.jpg"
     ]
    },
    {
@@ -39,7 +39,7 @@
      "swap fries for sweet potato fries"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/02.jpg"
     ]
    },
    {
@@ -52,7 +52,7 @@
      "swap milkshake for banana smoothie"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/03.jpg"
     ]
    },
    {
@@ -65,7 +65,7 @@
      "swap bubble tea for tea"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/04.jpg"
     ]
    },
    {
@@ -78,7 +78,7 @@
      "swap cookies for oat cookies"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/05.jpg"
     ]
    },
    {
@@ -91,7 +91,7 @@
      "swap gummies for frozen berries"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/01-swaps/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/01-swaps/06.jpg"
     ]
    },
    {
@@ -112,7 +112,7 @@
  "02-underlog": {
   "name": "Weight Class · Underlog",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "calorietracking",
    "caloriedeficit",
    "macros",
@@ -136,7 +136,7 @@
      "calories i forgot to count 😭"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/01.jpg"
     ]
    },
    {
@@ -149,7 +149,7 @@
      "1. olive oil (1 tbsp olive oil = 119 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/02.jpg"
     ]
    },
    {
@@ -162,7 +162,7 @@
      "2. salad dressing (2 tbsp ranch = 129 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/03.jpg"
     ]
    },
    {
@@ -175,7 +175,7 @@
      "3. peanut butter (2 tbsp peanut butter = 191 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/04.jpg"
     ]
    },
    {
@@ -188,7 +188,7 @@
      "4. granola (60g granola = 293 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/05.jpg"
     ]
    },
    {
@@ -201,7 +201,7 @@
      "5. nuts (31g walnuts = 200 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/06.jpg"
     ]
    },
    {
@@ -214,7 +214,7 @@
      "6. avocado (a whole avocado = 322 cals)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/02-underlog/07.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/02-underlog/07.jpg"
     ]
    },
    {
@@ -235,7 +235,7 @@
  "03-higher-lower": {
   "name": "Weight Class · Higher Lower",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "foodswaps",
    "caloriedeficit",
    "nutritionfacts",
@@ -259,7 +259,7 @@
      "which one are you picking?"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/03-higher-lower/01.jpg"
     ]
    },
    {
@@ -272,7 +272,7 @@
      "potato chips 149 cals ➡️ air-popped popcorn 107 cals (28g each)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/03-higher-lower/02.jpg"
     ]
    },
    {
@@ -285,7 +285,7 @@
      "granola 293 cals (60g) ➡️ porridge oats 152 cals (40g)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/03-higher-lower/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/03-higher-lower/03.jpg"
     ]
    },
    {
@@ -306,7 +306,7 @@
  "04-100-calories": {
   "name": "Weight Class · 100 Calories",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "100calories",
    "foodcomparison",
    "caloriedeficit",
@@ -329,7 +329,7 @@
      "the difference is wild..."
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/01.jpg"
     ]
    },
    {
@@ -342,7 +342,7 @@
      "189g of mandarins = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/02.jpg"
     ]
    },
    {
@@ -355,7 +355,7 @@
      "17g of peanut butter = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/03.jpg"
     ]
    },
    {
@@ -368,7 +368,7 @@
      "141g of porridge (made with water) = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/04.jpg"
     ]
    },
    {
@@ -381,7 +381,7 @@
      "556g of tomatoes = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/05.jpg"
     ]
    },
    {
@@ -394,7 +394,7 @@
      "169g of greek yogurt (0%) = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/06.jpg"
     ]
    },
    {
@@ -407,7 +407,7 @@
      "20g of tortilla chips = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/07.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/07.jpg"
     ]
    },
    {
@@ -420,7 +420,7 @@
      "15g of walnuts = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/08.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/08.jpg"
     ]
    },
    {
@@ -433,7 +433,7 @@
      "112g of banana = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/09.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/09.jpg"
     ]
    },
    {
@@ -446,7 +446,7 @@
      "667g of cucumber = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/10.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/10.jpg"
     ]
    },
    {
@@ -459,7 +459,7 @@
      "17g of dark chocolate (70-85%) = 100 calories"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/04-100-calories/11.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/04-100-calories/11.jpg"
     ]
    },
    {
@@ -480,8 +480,8 @@
  "05-by-meal": {
   "name": "Weight Class · By Meal",
   "hashtags": [
-   "useweightclass",
-   "healthyfood",
+   "weightclassapp",
+   "healthyvsunhealthy",
    "whatieatinaday",
    "calorietracking",
    "mealideas",
@@ -503,7 +503,7 @@
      "healthy breakfast ✅"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/01.jpg"
     ]
    },
    {
@@ -516,7 +516,7 @@
      "the breakfast that adds up fast"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/02.jpg"
     ]
    },
    {
@@ -529,7 +529,7 @@
      "better lunch"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/03.jpg"
     ]
    },
    {
@@ -542,7 +542,7 @@
      "the lunch that adds up fast"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/04.jpg"
     ]
    },
    {
@@ -555,7 +555,7 @@
      "better snack"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/05.jpg"
     ]
    },
    {
@@ -568,7 +568,7 @@
      "the snack that adds up fast"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/06.jpg"
     ]
    },
    {
@@ -581,7 +581,7 @@
      "better dinner"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/07.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/07.jpg"
     ]
    },
    {
@@ -594,7 +594,7 @@
      "the dinner that adds up fast"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/05-by-meal/08.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/05-by-meal/08.jpg"
     ]
    },
    {
@@ -615,7 +615,7 @@
  "06-burn-300": {
   "name": "Weight Class · Burn 300",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "burncalories",
    "fitnesstips",
    "caloriedeficit",
@@ -638,7 +638,7 @@
      "how long it takes to burn 300 cals..."
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/01.jpg"
     ]
    },
    {
@@ -651,7 +651,7 @@
      "90 to 120 minutes of yoga"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/02.jpg"
     ]
    },
    {
@@ -664,7 +664,7 @@
      "98 to 130 minutes of shopping"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/03.jpg"
     ]
    },
    {
@@ -677,7 +677,7 @@
      "112 to 150 minutes of cooking"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/04.jpg"
     ]
    },
    {
@@ -690,7 +690,7 @@
      "2.9 to 3.9 hours of sitting / doing nothing"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/05.jpg"
     ]
    },
    {
@@ -703,7 +703,7 @@
      "32 to 43 minutes of jogging"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/06-burn-300/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/06-burn-300/06.jpg"
     ]
    },
    {
@@ -724,7 +724,7 @@
  "07-plates": {
   "name": "Weight Class · Plates",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "highproteinbreakfast",
    "breakfastideas",
    "whatieat",
@@ -747,7 +747,7 @@
      "what i eat for breakfast in a deficit"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/07-plates/01.jpg"
     ]
    },
    {
@@ -760,7 +760,7 @@
      "breakfast 2"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/07-plates/02.jpg"
     ]
    },
    {
@@ -773,7 +773,7 @@
      "this one's my favourite"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/07-plates/03.jpg"
     ]
    },
    {
@@ -786,7 +786,7 @@
      "breakfast 4"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/07-plates/04.jpg"
     ]
    },
    {
@@ -799,7 +799,7 @@
      "breakfast 5"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/07-plates/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/07-plates/05.jpg"
     ]
    },
    {
@@ -820,7 +820,7 @@
  "08-old-new": {
   "name": "Weight Class · Old New",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "calorietracking",
    "oldmevsnewme",
    "caloriedeficit",
@@ -843,7 +843,7 @@
      "old me: pours oil straight from the bottle / new me: 1 tbsp = 119 cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/01.jpg"
     ]
    },
    {
@@ -856,7 +856,7 @@
      "dressing edition: 2 tbsp ranch = 129 cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/02.jpg"
     ]
    },
    {
@@ -869,7 +869,7 @@
      "peanut butter edition: 2 tbsp (32g) = 191 cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/03.jpg"
     ]
    },
    {
@@ -882,7 +882,7 @@
      "rice edition: 100g raw = 365 cals, 100g cooked = 130"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/04.jpg"
     ]
    },
    {
@@ -895,7 +895,7 @@
      "juice edition: 1 cup oj = 112 cals, 1 orange = 69"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/05.jpg"
     ]
    },
    {
@@ -908,7 +908,7 @@
      "avocado edition: whole avocado = 322 cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/06.jpg"
     ]
    },
    {
@@ -921,7 +921,7 @@
      "weight class shows me the trend so one day doesn't ruin my mood"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/08-old-new/07.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/08-old-new/07.jpg"
     ]
    }
   ]
@@ -929,7 +929,7 @@
  "09-guess": {
   "name": "Weight Class · Guess",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "guessthecalories",
    "calorietracking",
    "highprotein",
@@ -952,7 +952,7 @@
      "let's test your knowledge... guess the cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/01.jpg"
     ]
    },
    {
@@ -965,7 +965,7 @@
      "number 1, guess 👇"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/02.jpg"
     ]
    },
    {
@@ -991,7 +991,7 @@
      "number 2, guess 👇"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/04.jpg"
     ]
    },
    {
@@ -1004,7 +1004,7 @@
      "answer: 372 cals (weight class)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/05.jpg"
     ]
    },
    {
@@ -1017,7 +1017,7 @@
      "number 3, guess 👇"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/06.jpg"
     ]
    },
    {
@@ -1030,7 +1030,7 @@
      "answer: 450 cals (weight class)"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/07.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/07.jpg"
     ]
    },
    {
@@ -1043,7 +1043,7 @@
      "your turn 👀 comment your guess"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/09-guess/08.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/09-guess/08.jpg"
     ]
    }
   ]
@@ -1051,7 +1051,7 @@
  "10-200-calories": {
   "name": "Weight Class · 200 Calories",
   "hashtags": [
-   "useweightclass",
+   "weightclassapp",
    "200calories",
    "volumeeating",
    "caloriedeficit",
@@ -1074,7 +1074,7 @@
      "potatoes 286g vs peanut butter 33g. both 200 cals"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/01.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/01.jpg"
     ]
    },
    {
@@ -1087,7 +1087,7 @@
      "carbs edition 🍚"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/02.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/02.jpg"
     ]
    },
    {
@@ -1100,7 +1100,7 @@
      "you can eat SO much of these"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/03.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/03.jpg"
     ]
    },
    {
@@ -1113,7 +1113,7 @@
      "these go fast"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/04.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/04.jpg"
     ]
    },
    {
@@ -1126,7 +1126,7 @@
      "all 200 cals, all protein"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/05.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/05.jpg"
     ]
    },
    {
@@ -1139,7 +1139,7 @@
      "same 200 calories, pick one"
     ],
     "images": [
-     "https://raw.githubusercontent.com/TayoAki/LeadFinder/PENDING/research/weight-class-slides/noise/10-200-calories/06.jpg"
+     "https://raw.githubusercontent.com/TayoAki/LeadFinder/158280b75d1bd5b2b27627ef7f1a844fef8c0189/research/weight-class-slides/noise/10-200-calories/06.jpg"
     ]
    },
    {
